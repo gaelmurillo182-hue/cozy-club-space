@@ -91,10 +91,10 @@ export function Contact() {
                   <div>
                     <p className="font-medium mb-1">Телефон</p>
                     <a
-                      href="tel:+79999999999"
+                      href="tel:+79126195727"
                       className="text-primary hover:underline"
                     >
-                      +7 (999) 999-99-99
+                      +7 (912) 619-57-27
                     </a>
                   </div>
                 </div>
@@ -118,36 +118,29 @@ export function Contact() {
                   <div>
                     <p className="font-medium mb-1">Telegram-канал</p>
                     <a
-                      href="https://t.me/topspin_ekb"
+                      href="https://t.me/knttopspin"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-primary hover:underline"
                     >
-                      @topspin_ekb
+                      @knttopspin
                     </a>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Map placeholder */}
+            {/* Map */}
             <div className="glass-card rounded-2xl overflow-hidden h-64">
               <iframe
-                src="https://yandex.ru/map-widget/v1/?um=constructor%3A...&amp;source=constructor"
+                src="https://yandex.ru/map-widget/v1/?ll=60.616474%2C56.834917&z=17&l=map&pt=60.616474%2C56.834917%2Cpm2rdm"
                 width="100%"
                 height="100%"
                 frameBorder="0"
-                className="opacity-80"
+                className="w-full h-full"
                 title="Карта"
+                allowFullScreen
               />
-              <div className="absolute inset-0 flex items-center justify-center bg-secondary/50">
-                <div className="text-center">
-                  <MapPin className="w-12 h-12 text-primary mx-auto mb-2" />
-                  <p className="text-muted-foreground">
-                    ул. Тверитина 45, Екатеринбург
-                  </p>
-                </div>
-              </div>
             </div>
           </div>
 

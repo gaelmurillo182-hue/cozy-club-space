@@ -1,4 +1,5 @@
 import { MapPin, Clock, Users, Trophy, Target, Zap } from "lucide-react";
+import heroBg from "@/assets/hero-bg.jpg";
 
 const features = [
   {
@@ -36,8 +37,14 @@ const features = [
 export function About() {
   return (
     <section id="about" className="py-20 md:py-32 relative">
-      {/* Background decoration */}
+      {/* Background with image */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute inset-0 bg-gradient-to-b from-background via-background/95 to-background" />
+        <img 
+          src={heroBg} 
+          alt="" 
+          className="absolute inset-0 w-full h-full object-cover opacity-10"
+        />
         <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-border to-transparent" />
       </div>
 
