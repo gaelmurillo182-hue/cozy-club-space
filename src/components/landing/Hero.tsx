@@ -39,7 +39,7 @@ export function Hero() {
             <img
               src={logo}
               alt="Топ-Спин - клуб настольного тенниса"
-              className="w-64 md:w-80 h-auto drop-shadow-2xl"
+              className="w-80 md:w-[450px] lg:w-[500px] h-auto drop-shadow-2xl"
             />
           </div>
 
@@ -72,9 +72,9 @@ export function Hero() {
               asChild
               className="border-primary/50 text-primary hover:bg-primary/10 font-semibold text-lg px-8 py-6"
             >
-              <a href="tel:+79999999999">
+              <a href="tel:+79126195727">
                 <Phone className="mr-2 h-5 w-5" />
-                +7 (999) 999-99-99
+                +7 (912) 619-57-27
               </a>
             </Button>
           </div>
@@ -82,7 +82,7 @@ export function Hero() {
           {/* Social links */}
           <div className="flex items-center gap-6 mb-12">
             <a
-              href="https://t.me/topspin_ekb"
+              href="https://t.me/knttopspin"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
@@ -93,7 +93,7 @@ export function Hero() {
               <span className="font-medium">Telegram</span>
             </a>
             <a
-              href="https://vk.com/topspin_ekb"
+              href="https://vk.ru/knttopspin"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
@@ -104,7 +104,7 @@ export function Hero() {
               <span className="font-medium">ВКонтакте</span>
             </a>
             <a
-              href="https://wa.me/79999999999"
+              href="https://wa.me/79126195727"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"

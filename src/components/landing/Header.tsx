@@ -42,7 +42,7 @@ export function Header() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <a href="#" className="flex items-center gap-2">
-            <img src={logo} alt="Топ-Спин" className="h-12 w-auto" />
+            <img src={logo} alt="Топ-Спин" className="h-14 md:h-16 w-auto" />
           </a>
 
           {/* Desktop Navigation */}
@@ -61,11 +61,11 @@ export function Header() {
           {/* Phone & CTA */}
           <div className="hidden lg:flex items-center gap-4">
             <a
-              href="tel:+79999999999"
+              href="tel:+79126195727"
               className="flex items-center gap-2 text-foreground hover:text-primary transition-colors"
             >
               <Phone className="h-4 w-4" />
-              <span className="font-medium">+7 (999) 999-99-99</span>
+              <span className="font-medium">+7 (912) 619-57-27</span>
             </a>
             <Button
               onClick={() => scrollToSection("#contact")}
@@ -98,11 +98,11 @@ export function Header() {
                 </button>
               ))}
               <a
-                href="tel:+79999999999"
+                href="tel:+79126195727"
                 className="flex items-center gap-2 text-primary font-medium"
               >
                 <Phone className="h-4 w-4" />
-                +7 (999) 999-99-99
+                +7 (912) 619-57-27
               </a>
               <Button
                 onClick={() => scrollToSection("#contact")}

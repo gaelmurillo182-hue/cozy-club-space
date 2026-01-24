@@ -10,7 +10,7 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-8 mb-12">
           {/* Logo & About */}
           <div className="md:col-span-2">
-            <img src={logo} alt="Топ-Спин" className="h-16 w-auto mb-4" />
+            <img src={logo} alt="Топ-Спин" className="h-20 md:h-24 w-auto mb-4" />
             <p className="text-muted-foreground max-w-md">
               Клуб настольного тенниса «Топ-Спин» — это место, где каждый может
               открыть для себя увлекательный мир настольного тенниса. Приходите
@@ -60,11 +60,11 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="tel:+79999999999"
+                  href="tel:+79126195727"
                   className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
                 >
                   <Phone className="w-4 h-4 text-primary" />
-                  +7 (999) 999-99-99
+                  +7 (912) 619-57-27
                 </a>
               </li>
               <li>
@@ -81,7 +81,7 @@ export function Footer() {
             {/* Social */}
             <div className="flex gap-4 mt-6">
               <a
-                href="https://t.me/topspin_ekb"
+                href="https://t.me/knttopspin"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-secondary/50 flex items-center justify-center hover:bg-primary/20 transition-colors"
@@ -91,7 +91,7 @@ export function Footer() {
                 </svg>
               </a>
               <a
-                href="https://vk.com/topspin_ekb"
+                href="https://vk.ru/knttopspin"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-secondary/50 flex items-center justify-center hover:bg-primary/20 transition-colors"
@@ -101,7 +101,7 @@ export function Footer() {
                 </svg>
               </a>
               <a
-                href="https://wa.me/79999999999"
+                href="https://wa.me/79126195727"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-secondary/50 flex items-center justify-center hover:bg-primary/20 transition-colors"
