@@ -3,6 +3,9 @@ import { Users, User, Baby, GraduationCap, Trophy, Dumbbell } from "lucide-react
 import trainingKids from "@/assets/training-kids.jpg";
 import tournament from "@/assets/tournament.jpg";
 import equipment from "@/assets/equipment.jpg";
+import doublesTournament from "@/assets/doubles-tournament.jpg";
+import adultTraining from "@/assets/adult-training.jpg";
+import beginnersTournament from "@/assets/beginners-tournament.jpg";
 
 const services = [
   {
@@ -19,7 +22,7 @@ const services = [
     price: "500",
     description: "Командные соревнования в парном разряде. Найдите партнёра или приходите со своим.",
     features: ["Командная игра", "Поиск партнёра", "Рейтинг TTWR"],
-    image: null,
+    image: doublesTournament,
   },
   {
     icon: Baby,
@@ -35,7 +38,7 @@ const services = [
     price: "800",
     description: "Индивидуальные и групповые занятия для взрослых любого уровня подготовки.",
     features: ["Любой уровень", "Гибкий график", "Персональный подход"],
-    image: null,
+    image: adultTraining,
   },
   {
     icon: GraduationCap,
@@ -43,7 +46,7 @@ const services = [
     price: "400",
     description: "Специальный формат для тех, кто только начинает свой путь в настольном теннисе.",
     features: ["Без опыта", "Дружеская атмосфера", "Обучение правилам"],
-    image: null,
+    image: beginnersTournament,
   },
   {
     icon: Dumbbell,
