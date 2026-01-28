@@ -118,7 +118,7 @@ export function Trainers() {
               className="group glass-card rounded-2xl overflow-hidden hover:border-primary/50 transition-all duration-300"
             >
               {/* Photo */}
-              <div className="h-64 overflow-hidden">
+              <div className="aspect-[4/5] overflow-hidden">
                 <img
                   src={trainer.photo}
                   alt={trainer.name}

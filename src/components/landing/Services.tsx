@@ -92,11 +92,11 @@ export function Services() {
             >
               {/* Image */}
               {service.image && (
-                <div className="h-40 overflow-hidden">
+                <div className="aspect-[16/10] overflow-hidden">
                   <img 
                     src={service.image} 
                     alt={service.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
               )}
