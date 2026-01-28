@@ -142,22 +142,6 @@ export function BookingModal() {
             </div>
 
             <div className="space-y-2">
-              <Label htmlFor="booking-email" className="text-foreground font-medium">
-                Email
-              </Label>
-              <Input
-                id="booking-email"
-                type="email"
-                value={formData.email}
-                onChange={(e) =>
-                  setFormData((prev) => ({ ...prev, email: e.target.value }))
-                }
-                placeholder="Email"
-                className="bg-secondary/50 border-border focus:border-primary text-foreground placeholder:text-muted-foreground rounded-xl h-12"
-              />
-            </div>
-
-            <div className="space-y-2">
               <Label htmlFor="booking-phone" className="text-foreground font-medium">
                 Телефон
               </Label>
