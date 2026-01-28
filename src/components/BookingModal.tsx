@@ -91,10 +91,10 @@ export function BookingModal() {
 
   return (
     <Dialog open={isBookingOpen} onOpenChange={(open) => !open && closeBooking()}>
-      <DialogContent className="sm:max-w-[500px] bg-[#FFF8F0] border-none p-0 overflow-hidden">
+      <DialogContent className="sm:max-w-[500px] bg-card border-border p-0 overflow-hidden">
         <div className="p-6 md:p-8">
           <DialogHeader className="mb-6">
-            <DialogTitle className="text-2xl md:text-3xl font-bold text-center text-foreground">
+            <DialogTitle className="text-2xl md:text-3xl font-bold text-center text-foreground font-display">
               Хотите записаться к нам на занятие?
             </DialogTitle>
             <p className="text-center text-muted-foreground mt-2">
@@ -115,7 +115,7 @@ export function BookingModal() {
                 }
                 placeholder="Как к вам обращаться?"
                 required
-                className="bg-white border-[#E8B89D] focus:border-primary rounded-full h-12"
+                className="bg-secondary/50 border-border focus:border-primary text-foreground placeholder:text-muted-foreground rounded-xl h-12"
               />
             </div>
 
@@ -131,7 +131,7 @@ export function BookingModal() {
                   setFormData((prev) => ({ ...prev, email: e.target.value }))
                 }
                 placeholder="Email"
-                className="bg-white border-[#E8B89D] focus:border-primary rounded-full h-12"
+                className="bg-secondary/50 border-border focus:border-primary text-foreground placeholder:text-muted-foreground rounded-xl h-12"
               />
             </div>
 
@@ -148,7 +148,7 @@ export function BookingModal() {
                 }
                 placeholder="+7 (000) 000-00-00"
                 required
-                className="bg-white border-[#E8B89D] focus:border-primary rounded-full h-12"
+                className="bg-secondary/50 border-border focus:border-primary text-foreground placeholder:text-muted-foreground rounded-xl h-12"
               />
             </div>
 
@@ -160,12 +160,16 @@ export function BookingModal() {
                   setFormData((prev) => ({ ...prev, serviceType: value }))
                 }
               >
-                <SelectTrigger className="bg-white border-[#E8B89D] focus:border-primary rounded-full h-12">
+                <SelectTrigger className="bg-secondary/50 border-border focus:border-primary text-foreground rounded-xl h-12">
                   <SelectValue placeholder="Выберите вид занятий" />
                 </SelectTrigger>
-                <SelectContent className="bg-white border-[#E8B89D]">
+                <SelectContent className="bg-card border-border z-50">
                   {serviceTypes.map((service) => (
-                    <SelectItem key={service} value={service}>
+                    <SelectItem 
+                      key={service} 
+                      value={service}
+                      className="text-foreground hover:bg-secondary/50 focus:bg-secondary/50 cursor-pointer"
+                    >
                       {service}
                     </SelectItem>
                   ))}
@@ -186,7 +190,7 @@ export function BookingModal() {
                       onCheckedChange={(checked) =>
                         handleContactMethodChange(method.id, checked as boolean)
                       }
-                      className="border-[#E8B89D] data-[state=checked]:bg-primary"
+                      className="border-primary data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
                     />
                     <label
                       htmlFor={`contact-${method.id}`}
@@ -206,22 +210,22 @@ export function BookingModal() {
                 onCheckedChange={(checked) =>
                   setFormData((prev) => ({ ...prev, agreement: checked as boolean }))
                 }
-                className="border-[#E8B89D] data-[state=checked]:bg-primary mt-0.5"
+                className="border-primary data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground mt-0.5"
               />
               <label
                 htmlFor="agreement"
                 className="text-sm text-foreground cursor-pointer"
               >
-                согласен в договором-офертой и с политикой конфиденциальности
+                согласен с договором-офертой и с политикой конфиденциальности
               </label>
             </div>
 
             <Button
               type="submit"
               disabled={isSubmitting}
-              className="w-full bg-[#E8A87C] hover:bg-[#D99A6E] text-white font-semibold py-6 rounded-full text-lg"
+              className="w-full gradient-gold text-primary-foreground font-semibold py-6 rounded-xl text-lg hover:opacity-90"
             >
-              {isSubmitting ? "Отправка..." : "отправить"}
+              {isSubmitting ? "Отправка..." : "Отправить"}
             </Button>
 
             <p className="text-center text-sm text-muted-foreground">
