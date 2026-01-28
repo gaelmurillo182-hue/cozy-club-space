@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -19,6 +18,7 @@ import {
 } from "@/components/ui/dialog";
 import { useBooking } from "@/contexts/BookingContext";
 import { useToast } from "@/hooks/use-toast";
+import { supabase } from "@/integrations/supabase/client";
 
 const serviceTypes = [
   "Одиночный турнир",
@@ -61,23 +61,45 @@ export function BookingModal() {
     }
 
     setIsSubmitting(true);
-    await new Promise((resolve) => setTimeout(resolve, 1000));
 
-    toast({
-      title: "Заявка отправлена!",
-      description: "Мы свяжемся с вами в ближайшее время.",
-    });
+    try {
+      const { data, error } = await supabase.functions.invoke("send-booking", {
+        body: {
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          serviceType: formData.serviceType,
+          contactMethods: formData.contactMethods,
+          formType: "booking",
+        },
+      });
 
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      serviceType: "",
-      contactMethods: [],
-      agreement: false,
-    });
-    setIsSubmitting(false);
-    closeBooking();
+      if (error) throw error;
+
+      toast({
+        title: "Заявка отправлена!",
+        description: "Мы свяжемся с вами в ближайшее время.",
+      });
+
+      setFormData({
+        name: "",
+        email: "",
+        phone: "",
+        serviceType: "",
+        contactMethods: [],
+        agreement: false,
+      });
+      closeBooking();
+    } catch (error) {
+      console.error("Error submitting booking:", error);
+      toast({
+        title: "Ошибка",
+        description: "Не удалось отправить заявку. Попробуйте позже.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleContactMethodChange = (methodId: string, checked: boolean) => {
