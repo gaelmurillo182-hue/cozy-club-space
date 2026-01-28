@@ -88,13 +88,13 @@ export function Contact() {
                   <div className="w-12 h-12 rounded-xl gradient-gold flex items-center justify-center flex-shrink-0">
                     <Phone className="w-6 h-6 text-primary-foreground" />
                   </div>
-                  <div>
+                <div>
                     <p className="font-medium mb-1">Телефон</p>
                     <a
-                      href="tel:+79126195727"
+                      href="tel:+79014542035"
                       className="text-primary hover:underline"
                     >
-                      +7 (912) 619-57-27
+                      +7 (901) 454-20-35
                     </a>
                   </div>
                 </div>
@@ -142,6 +142,24 @@ export function Contact() {
                 allowFullScreen
               />
             </div>
+
+            {/* Yandex Maps Badge */}
+            <a
+              href="https://yandex.ru/maps/-/CLtpVK2a"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-3 glass-card rounded-xl p-4 hover:border-primary/50 transition-all"
+            >
+              <div className="w-10 h-10 rounded-lg bg-[#FC3F1D] flex items-center justify-center flex-shrink-0">
+                <svg className="w-6 h-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+              </div>
+              <div>
+                <p className="font-medium text-sm">Мы на Яндекс.Картах</p>
+                <p className="text-muted-foreground text-xs">Посмотреть на карте</p>
+              </div>
+            </a>
           </div>
 
           {/* Contact form */}
