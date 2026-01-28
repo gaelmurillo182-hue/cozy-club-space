@@ -69,11 +69,11 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="mailto:info@topspin-ekb.ru"
+                  href="mailto:artemkin1998@bk.ru"
                   className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
                 >
                   <Mail className="w-4 h-4 text-primary" />
-                  info@topspin-ekb.ru
+                  artemkin1998@bk.ru
                 </a>
               </li>
             </ul>
