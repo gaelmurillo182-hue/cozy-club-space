@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { MapPin, Phone, Clock, Send, MessageCircle } from "lucide-react";
+import { MapPin, Phone, Clock, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -203,40 +203,49 @@ export function Contact() {
 
           {/* Contact form */}
           <div className="glass-card rounded-2xl p-8">
-            <h3 className="text-xl font-semibold font-display mb-6">
-              Оставить заявку
+            <h3 className="text-2xl font-bold font-display mb-2 text-center">
+              Хотите записаться к нам на занятие?
             </h3>
+            <p className="text-center text-muted-foreground mb-6">
+              заполните форму
+            </p>
 
-            <form onSubmit={handleSubmit} className="space-y-6">
+            <form onSubmit={handleSubmit} className="space-y-5">
               <div className="space-y-2">
-                <Label htmlFor="name">Ваше имя *</Label>
+                <Label htmlFor="name" className="text-foreground font-medium">
+                  Ваше имя *
+                </Label>
                 <Input
                   id="name"
                   name="name"
                   value={formData.name}
                   onChange={handleChange}
-                  placeholder="Иван Иванов"
+                  placeholder="Как к вам обращаться?"
                   required
-                  className="bg-secondary/30 border-border/50 focus:border-primary"
+                  className="bg-secondary/50 border-border focus:border-primary text-foreground placeholder:text-muted-foreground rounded-xl h-12"
                 />
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="phone">Телефон *</Label>
+                <Label htmlFor="phone" className="text-foreground font-medium">
+                  Телефон *
+                </Label>
                 <Input
                   id="phone"
                   name="phone"
                   type="tel"
                   value={formData.phone}
                   onChange={handleChange}
-                  placeholder="+7 (999) 999-99-99"
+                  placeholder="+7 (000) 000-00-00"
                   required
-                  className="bg-secondary/30 border-border/50 focus:border-primary"
+                  className="bg-secondary/50 border-border focus:border-primary text-foreground placeholder:text-muted-foreground rounded-xl h-12"
                 />
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="message">Сообщение</Label>
+                <Label htmlFor="message" className="text-foreground font-medium">
+                  Сообщение
+                </Label>
                 <Textarea
                   id="message"
                   name="message"
@@ -244,23 +253,16 @@ export function Contact() {
                   onChange={handleChange}
                   placeholder="Хочу записаться на тренировку..."
                   rows={4}
-                  className="bg-secondary/30 border-border/50 focus:border-primary resize-none"
+                  className="bg-secondary/50 border-border focus:border-primary text-foreground placeholder:text-muted-foreground rounded-xl resize-none"
                 />
               </div>
 
               <Button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full gradient-gold text-primary-foreground font-semibold py-6 hover:opacity-90"
+                className="w-full gradient-gold text-primary-foreground font-semibold py-6 rounded-xl text-lg hover:opacity-90"
               >
-                {isSubmitting ? (
-                  "Отправка..."
-                ) : (
-                  <>
-                    <Send className="mr-2 h-5 w-5" />
-                    Отправить заявку
-                  </>
-                )}
+                {isSubmitting ? "Отправка..." : "Отправить"}
               </Button>
 
               <p className="text-xs text-muted-foreground text-center">
