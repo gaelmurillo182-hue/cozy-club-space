@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Users, User, Baby, GraduationCap, Trophy, Dumbbell } from "lucide-react";
+import { useBooking } from "@/contexts/BookingContext";
 import trainingKids from "@/assets/training-kids.jpg";
 import tournament from "@/assets/tournament.jpg";
 import equipment from "@/assets/equipment.jpg";
@@ -59,12 +60,7 @@ const services = [
 ];
 
 export function Services() {
-  const scrollToContact = () => {
-    const element = document.querySelector("#contact");
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
+  const { openBooking } = useBooking();
 
   return (
     <section id="services" className="py-20 md:py-32 relative">
@@ -141,7 +137,7 @@ export function Services() {
 
                 {/* CTA */}
                 <Button
-                  onClick={scrollToContact}
+                  onClick={openBooking}
                   variant="outline"
                   className="w-full border-primary/50 text-primary hover:bg-primary hover:text-primary-foreground transition-all"
                 >

@@ -1,5 +1,6 @@
 import { Check, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useBooking } from "@/contexts/BookingContext";
 
 const subscriptions = [
   {
@@ -62,12 +63,7 @@ const subscriptions = [
 ];
 
 export function Subscriptions() {
-  const scrollToContact = () => {
-    const element = document.querySelector("#contact");
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
+  const { openBooking } = useBooking();
 
   return (
     <section id="subscriptions" className="py-20 md:py-32 relative">
@@ -146,7 +142,7 @@ export function Subscriptions() {
 
               {/* CTA */}
               <Button
-                onClick={scrollToContact}
+                onClick={openBooking}
                 className={
                   sub.popular
                     ? "w-full gradient-gold text-primary-foreground font-semibold hover:opacity-90"

@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useBooking } from "@/contexts/BookingContext";
 import logo from "@/assets/logo.png";
 
 const navLinks = [
@@ -15,6 +16,7 @@ const navLinks = [
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const { openBooking } = useBooking();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -61,14 +63,14 @@ export function Header() {
           {/* Phone & CTA */}
           <div className="hidden lg:flex items-center gap-4">
             <a
-              href="tel:+79126195727"
+              href="tel:+79014542035"
               className="flex items-center gap-2 text-foreground hover:text-primary transition-colors"
             >
               <Phone className="h-4 w-4" />
-              <span className="font-medium">+7 (912) 619-57-27</span>
+              <span className="font-medium">+7 (901) 454-20-35</span>
             </a>
             <Button
-              onClick={() => scrollToSection("#contact")}
+              onClick={openBooking}
               className="gradient-gold text-primary-foreground font-semibold hover:opacity-90"
             >
               Записаться
@@ -98,14 +100,17 @@ export function Header() {
                 </button>
               ))}
               <a
-                href="tel:+79126195727"
+                href="tel:+79014542035"
                 className="flex items-center gap-2 text-primary font-medium"
               >
                 <Phone className="h-4 w-4" />
-                +7 (912) 619-57-27
+                +7 (901) 454-20-35
               </a>
               <Button
-                onClick={() => scrollToSection("#contact")}
+                onClick={() => {
+                  setIsMobileMenuOpen(false);
+                  openBooking();
+                }}
                 className="gradient-gold text-primary-foreground font-semibold w-full"
               >
                 Записаться

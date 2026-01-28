@@ -60,11 +60,11 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="tel:+79126195727"
+                  href="tel:+79014542035"
                   className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
                 >
                   <Phone className="w-4 h-4 text-primary" />
-                  +7 (912) 619-57-27
+                  +7 (901) 454-20-35
                 </a>
               </li>
               <li>

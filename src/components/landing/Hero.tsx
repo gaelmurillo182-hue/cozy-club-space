@@ -1,14 +1,10 @@
 import { ArrowDown, MessageCircle, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useBooking } from "@/contexts/BookingContext";
 import logo from "@/assets/logo.png";
 
 export function Hero() {
-  const scrollToContact = () => {
-    const element = document.querySelector("#contact");
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
+  const { openBooking } = useBooking();
 
   const scrollToAbout = () => {
     const element = document.querySelector("#about");
@@ -59,7 +55,7 @@ export function Hero() {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 mb-12">
             <Button
-              onClick={scrollToContact}
+              onClick={openBooking}
               size="lg"
               className="gradient-gold text-primary-foreground font-semibold text-lg px-8 py-6 glow-gold hover:opacity-90 transition-all"
             >
@@ -72,9 +68,9 @@ export function Hero() {
               asChild
               className="border-primary/50 text-primary hover:bg-primary/10 font-semibold text-lg px-8 py-6"
             >
-              <a href="tel:+79126195727">
+              <a href="tel:+79014542035">
                 <Phone className="mr-2 h-5 w-5" />
-                +7 (912) 619-57-27
+                +7 (901) 454-20-35
               </a>
             </Button>
           </div>

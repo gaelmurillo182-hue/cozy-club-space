@@ -7,22 +7,27 @@ import { Trainers } from "@/components/landing/Trainers";
 import { Subscriptions } from "@/components/landing/Subscriptions";
 import { Contact } from "@/components/landing/Contact";
 import { Footer } from "@/components/landing/Footer";
+import { BookingProvider } from "@/contexts/BookingContext";
+import { BookingModal } from "@/components/BookingModal";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background">
-      <Header />
-      <main>
-        <Hero />
-        <About />
-        <Services />
-        <Schedule />
-        <Trainers />
-        <Subscriptions />
-        <Contact />
-      </main>
-      <Footer />
-    </div>
+    <BookingProvider>
+      <div className="min-h-screen bg-background">
+        <Header />
+        <main>
+          <Hero />
+          <About />
+          <Services />
+          <Schedule />
+          <Trainers />
+          <Subscriptions />
+          <Contact />
+        </main>
+        <Footer />
+        <BookingModal />
+      </div>
+    </BookingProvider>
   );
 };
 
