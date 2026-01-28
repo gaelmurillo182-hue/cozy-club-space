@@ -236,19 +236,6 @@ export function Contact() {
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="email">Email</Label>
-                <Input
-                  id="email"
-                  name="email"
-                  type="email"
-                  value={formData.email}
-                  onChange={handleChange}
-                  placeholder="ivan@example.com"
-                  className="bg-secondary/30 border-border/50 focus:border-primary"
-                />
-              </div>
-
-              <div className="space-y-2">
                 <Label htmlFor="message">Сообщение</Label>
                 <Textarea
                   id="message"

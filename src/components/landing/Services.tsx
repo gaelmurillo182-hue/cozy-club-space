@@ -28,7 +28,7 @@ const services = [
   {
     icon: Baby,
     title: "Детская секция",
-    price: "600",
+    price: "500",
     description: "Групповые занятия для детей от 6 лет. Развитие координации и спортивных навыков.",
     features: ["От 6 лет", "Группы по уровню", "Опытные тренеры"],
     image: trainingKids,
@@ -36,7 +36,7 @@ const services = [
   {
     icon: User,
     title: "Тренировка для взрослых",
-    price: "800",
+    price: "900",
     description: "Индивидуальные и групповые занятия для взрослых любого уровня подготовки.",
     features: ["Любой уровень", "Гибкий график", "Персональный подход"],
     image: adultTraining,
@@ -44,7 +44,7 @@ const services = [
   {
     icon: GraduationCap,
     title: "Турнир для начинающих",
-    price: "400",
+    price: "500",
     description: "Специальный формат для тех, кто только начинает свой путь в настольном теннисе.",
     features: ["Без опыта", "Дружеская атмосфера", "Обучение правилам"],
     image: beginnersTournament,
@@ -52,9 +52,10 @@ const services = [
   {
     icon: Dumbbell,
     title: "Свободная игра",
-    price: "300",
-    description: "Аренда стола для самостоятельной игры. Инвентарь предоставляется.",
-    features: ["Аренда стола", "Инвентарь включён", "Почасовая оплата"],
+    price: "600",
+    priceNote: "с ракетками 800 ₽",
+    description: "Аренда стола для самостоятельной игры. Ракетки — +200 ₽ к стоимости.",
+    features: ["Аренда стола", "Ракетки +200 ₽", "Почасовая оплата"],
     image: equipment,
   },
 ];
@@ -117,6 +118,9 @@ export function Services() {
                       {service.price}
                     </span>
                     <span className="text-muted-foreground text-sm block">руб.</span>
+                    {service.priceNote && (
+                      <span className="text-xs text-primary">{service.priceNote}</span>
+                    )}
                   </div>
                 </div>
 
