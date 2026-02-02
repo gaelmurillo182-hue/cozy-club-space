@@ -55,19 +55,13 @@ export function About() {
             О нашем клубе
           </span>
           <h1 className="text-3xl md:text-5xl font-bold font-display mb-6">
-            О клубе
+            Почему выбирают{" "}
+            <span className="text-gradient-gold">«Топ-Спин»</span>
           </h1>
-          <p className="text-muted-foreground text-lg max-w-3xl mx-auto mb-8">
-            Клуб настольного тенниса «Топ-Спин» — это современное спортивное пространство 
-            в самом центре Екатеринбурга. С 2019 года мы помогаем детям и взрослым 
-            осваивать настольный теннис — от первых шагов до участия в профессиональных 
-            турнирах с международным рейтингом TTWR.
-          </p>
-          <p className="text-muted-foreground max-w-3xl mx-auto">
-            Наш клуб оснащён профессиональными столами, современной системой освещения 
-            и комфортной зоной отдыха. Мы проводим более 140 турниров в год, регулярные 
-            тренировки для всех возрастов и уровней подготовки. У нас работает система 
-            бесконтактного доступа — вы можете бронировать стол и заниматься в удобное время.
+          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+            Мы создали пространство, где каждый может раскрыть свой потенциал
+            в настольном теннисе — от первого знакомства с ракеткой до
+            профессиональных турниров.
           </p>
         </div>
 
@@ -91,7 +85,7 @@ export function About() {
         </div>
 
         {/* Stats */}
-        <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8">
           {[
             { value: "5+", label: "Лет опыта" },
             { value: "500+", label: "Учеников" },
@@ -105,38 +99,6 @@ export function About() {
               <div className="text-muted-foreground">{stat.label}</div>
             </div>
           ))}
-        </div>
-
-        {/* FAQ Section */}
-        <div className="mt-20">
-          <h2 className="text-2xl md:text-3xl font-bold font-display text-center mb-10">
-            Часто задаваемые <span className="text-gradient-gold">вопросы</span>
-          </h2>
-          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-            {[
-              {
-                q: "Нужен ли опыт для занятий?",
-                a: "Нет, мы принимаем игроков любого уровня — от полных новичков до опытных спортсменов. Тренеры подберут программу под ваши цели."
-              },
-              {
-                q: "С какого возраста берёте детей?",
-                a: "Детская секция принимает детей от 6 лет. Группы формируются по возрасту и уровню подготовки."
-              },
-              {
-                q: "Нужно ли приносить свой инвентарь?",
-                a: "Нет, всё необходимое оборудование есть в клубе. Вы можете играть нашими ракетками или принести свои."
-              },
-              {
-                q: "Как записаться на тренировку?",
-                a: "Оставьте заявку на сайте, позвоните нам или напишите в Telegram. Мы свяжемся и подберём удобное время."
-              },
-            ].map((faq) => (
-              <div key={faq.q} className="glass-card rounded-xl p-5">
-                <h3 className="font-semibold mb-2">{faq.q}</h3>
-                <p className="text-muted-foreground text-sm">{faq.a}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>

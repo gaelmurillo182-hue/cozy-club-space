@@ -75,17 +75,12 @@ export function Subscriptions() {
             Абонементы
           </span>
           <h1 className="text-3xl md:text-5xl font-bold font-display mb-6">
-            Абонементы
+            Выгодные{" "}
+            <span className="text-gradient-gold">абонементы</span>
           </h1>
-          <p className="text-muted-foreground text-lg max-w-3xl mx-auto mb-8">
-            Абонементы в клубе «Топ-Спин» позволяют экономить на занятиях. Чем больше 
-            тренировок в месяц — тем ниже стоимость каждого посещения. Все абонементы 
-            включают доступ к профессиональному инвентарю.
-          </p>
-          <p className="text-muted-foreground max-w-3xl mx-auto">
-            Выберите подходящий тариф: для регулярных тренировок рекомендуем «Оптимальный» 
-            со скидкой на турниры, для детей — специальный детский абонемент с фиксированной 
-            ценой за занятие 500₽.
+          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+            Выберите абонемент, который подходит именно вам. Чем больше
+            посещений — тем выгоднее цена за занятие.
           </p>
         </div>
 
@@ -160,72 +155,6 @@ export function Subscriptions() {
               </Button>
             </div>
           ))}
-        </div>
-
-        {/* What's included */}
-        <div className="mt-20 grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-          <div className="glass-card rounded-2xl p-6">
-            <h2 className="text-xl font-semibold font-display mb-4">Что входит в абонемент</h2>
-            <ul className="space-y-3 text-muted-foreground">
-              <li className="flex items-start gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
-                Групповые тренировки с профессиональным тренером
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
-                Использование клубного инвентаря (ракетки, мячи)
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
-                Доступ в зону отдыха с кулером и раздевалкой
-              </li>
-            </ul>
-          </div>
-          <div className="glass-card rounded-2xl p-6">
-            <h2 className="text-xl font-semibold font-display mb-4">Как оплатить</h2>
-            <ul className="space-y-3 text-muted-foreground">
-              <li className="flex items-start gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
-                Наличными или картой в клубе
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
-                Переводом на карту (реквизиты у администратора)
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
-                Абонемент активируется с первого посещения
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        {/* FAQ */}
-        <div className="mt-20">
-          <h2 className="text-2xl md:text-3xl font-bold font-display text-center mb-10">
-            Вопросы об <span className="text-gradient-gold">абонементах</span>
-          </h2>
-          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-            {[
-              {
-                q: "Можно ли заморозить абонемент?",
-                a: "Да, заморозка возможна на срок до 14 дней при наличии уважительной причины. Обратитесь к администратору."
-              },
-              {
-                q: "Переносятся ли неиспользованные занятия?",
-                a: "Нет, абонемент действует в течение оплаченного месяца. Планируйте посещения заранее."
-              },
-              {
-                q: "Можно ли вернуть деньги за абонемент?",
-                a: "Возврат возможен только за неиспользованные занятия с удержанием комиссии. Подробности у администратора."
-              },
-            ].map((faq) => (
-              <div key={faq.q} className="glass-card rounded-xl p-5">
-                <h3 className="font-semibold mb-2">{faq.q}</h3>
-                <p className="text-muted-foreground text-sm">{faq.a}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>
