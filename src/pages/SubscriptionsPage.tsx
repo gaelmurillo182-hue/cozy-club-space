@@ -9,14 +9,14 @@ const SubscriptionsPage = () => {
   return (
     <BookingProvider>
       <Helmet>
-        <title>Абонементы и цены — клуб настольного тенниса «Топ-Спин»</title>
-        <meta name="description" content="Абонементы на занятия и свободную игру от 3200₽. Условия, что входит, как оплатить. Детские и взрослые программы в Екатеринбурге." />
+        <title>Абонементы и цены — клуб «Топ-Спин» (Екатеринбург)</title>
+        <meta name="description" content="Абонементы для взрослых и детей, разовые посещения, что входит и условия. Выберите формат и запишитесь онлайн." />
         <link rel="canonical" href="https://xn--h1akbeale.xn--p1ai/subscriptions" />
       </Helmet>
       <div className="min-h-screen bg-background">
         <Header />
         <main className="pt-24">
-          <Subscriptions />
+          <Subscriptions headingLevel={1} />
         </main>
         <Footer />
         <BookingModal />

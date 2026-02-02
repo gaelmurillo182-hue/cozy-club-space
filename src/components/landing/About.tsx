@@ -34,7 +34,13 @@ const features = [
   },
 ];
 
-export function About() {
+interface AboutProps {
+  headingLevel?: 1 | 2;
+}
+
+export function About({ headingLevel = 2 }: AboutProps) {
+  const Heading = headingLevel === 1 ? "h1" : "h2";
+
   return (
     <section id="about" className="py-20 md:py-32 relative">
       {/* Background with image */}
@@ -54,10 +60,10 @@ export function About() {
           <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
             О нашем клубе
           </span>
-          <h1 className="text-3xl md:text-5xl font-bold font-display mb-6">
+          <Heading className="text-3xl md:text-5xl font-bold font-display mb-6">
             Почему выбирают{" "}
             <span className="text-gradient-gold">«Топ-Спин»</span>
-          </h1>
+          </Heading>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Мы создали пространство, где каждый может раскрыть свой потенциал
             в настольном теннисе — от первого знакомства с ракеткой до

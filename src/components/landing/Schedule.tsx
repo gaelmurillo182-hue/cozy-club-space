@@ -46,7 +46,13 @@ const scheduleData = [
   },
 ];
 
-export function Schedule() {
+interface ScheduleProps {
+  headingLevel?: 1 | 2;
+}
+
+export function Schedule({ headingLevel = 2 }: ScheduleProps) {
+  const Heading = headingLevel === 1 ? "h1" : "h2";
+
   return (
     <section id="schedule" className="py-20 md:py-32 relative">
       <div className="container mx-auto px-4">
@@ -56,10 +62,10 @@ export function Schedule() {
             <Calendar className="inline-block w-4 h-4 mr-2" />
             Расписание
           </span>
-          <h1 className="text-3xl md:text-5xl font-bold font-display mb-6">
+          <Heading className="text-3xl md:text-5xl font-bold font-display mb-6">
             Расписание{" "}
             <span className="text-gradient-gold">занятий</span>
-          </h1>
+          </Heading>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Актуальное расписание тренировок и турниров. Запись на турниры
             осуществляется через Telegram-канал клуба.

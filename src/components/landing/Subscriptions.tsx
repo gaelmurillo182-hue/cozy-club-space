@@ -63,8 +63,13 @@ const subscriptions = [
   },
 ];
 
-export function Subscriptions() {
+interface SubscriptionsProps {
+  headingLevel?: 1 | 2;
+}
+
+export function Subscriptions({ headingLevel = 2 }: SubscriptionsProps) {
   const { openBooking } = useBooking();
+  const Heading = headingLevel === 1 ? "h1" : "h2";
 
   return (
     <section id="subscriptions" className="py-20 md:py-32 relative">
@@ -74,10 +79,10 @@ export function Subscriptions() {
           <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
             Абонементы
           </span>
-          <h1 className="text-3xl md:text-5xl font-bold font-display mb-6">
+          <Heading className="text-3xl md:text-5xl font-bold font-display mb-6">
             Выгодные{" "}
             <span className="text-gradient-gold">абонементы</span>
-          </h1>
+          </Heading>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Выберите абонемент, который подходит именно вам. Чем больше
             посещений — тем выгоднее цена за занятие.

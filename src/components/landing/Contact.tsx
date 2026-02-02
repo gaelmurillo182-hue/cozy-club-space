@@ -7,7 +7,11 @@ import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
 
-export function Contact() {
+interface ContactProps {
+  headingLevel?: 1 | 2;
+}
+
+export function Contact({ headingLevel = 2 }: ContactProps) {
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
@@ -16,6 +20,7 @@ export function Contact() {
     email: "",
     message: "",
   });
+  const Heading = headingLevel === 1 ? "h1" : "h2";
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -72,10 +77,10 @@ export function Contact() {
           <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
             Контакты
           </span>
-          <h1 className="text-3xl md:text-5xl font-bold font-display mb-6">
+          <Heading className="text-3xl md:text-5xl font-bold font-display mb-6">
             Свяжитесь{" "}
             <span className="text-gradient-gold">с нами</span>
-          </h1>
+          </Heading>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Оставьте заявку и мы свяжемся с вами для записи на тренировку
             или ответим на любые вопросы.
