@@ -89,8 +89,8 @@ export function About() {
           {[
             { value: "5+", label: "Лет опыта" },
             { value: "500+", label: "Учеников" },
-            { value: "50+", label: "Турниров в год" },
-            { value: "6", label: "Столов" },
+            { value: "140+", label: "Турниров в год" },
+            { value: "4", label: "Стола" },
           ].map((stat) => (
             <div key={stat.label} className="text-center">
               <div className="text-4xl md:text-5xl font-bold text-gradient-gold mb-2 font-display">
