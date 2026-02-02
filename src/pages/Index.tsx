@@ -12,13 +12,54 @@ import { BookingProvider } from "@/contexts/BookingContext";
 import { BookingModal } from "@/components/BookingModal";
 import { Helmet } from "react-helmet-async";
 
+const getSiteUrl = () =>
+  typeof window !== "undefined" ? window.location.origin : "https://xn--h1akbeale.xn--p1ai";
+
 const Index = () => {
+  const siteUrl = getSiteUrl();
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SportsActivityLocation",
+    "name": "Топ-Спин",
+    "description": "Клуб настольного тенниса «Топ-Спин» в Екатеринбурге: тренировки для детей и взрослых, турниры TTWR, свободная игра, абонементы.",
+    "url": `${siteUrl}/`,
+    "telephone": "+7-901-454-20-35",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "RU",
+      "addressRegion": "Свердловская область",
+      "addressLocality": "Екатеринбург",
+      "streetAddress": "ул. Тверитина, 45, 3 этаж (ТЦ «Максидом»)"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "09:00",
+        "closes": "22:00"
+      }
+    ],
+    "sameAs": [
+      "https://t.me/knttopspin",
+      "https://vk.ru/knttopspin"
+    ],
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 56.834917,
+      "longitude": 60.616474
+    }
+  };
+
   return (
     <BookingProvider>
       <Helmet>
         <title>Топ-Спин — Клуб настольного тенниса в Екатеринбурге</title>
         <meta name="description" content="Клуб настольного тенниса «Топ-Спин» в Екатеринбурге. Тренировки для детей и взрослых, турниры с рейтингом TTWR, профессиональные тренеры. Запишитесь на занятие!" />
         <link rel="canonical" href="https://xn--h1akbeale.xn--p1ai/" />
+        <script type="application/ld+json">
+          {JSON.stringify(jsonLd)}
+        </script>
       </Helmet>
       <div className="min-h-screen bg-background">
         <Header />
