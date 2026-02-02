@@ -10,13 +10,13 @@ const AboutPage = () => {
     <BookingProvider>
       <Helmet>
         <title>О клубе «Топ-Спин» — настольный теннис в Екатеринбурге</title>
-        <meta name="description" content="Клуб настольного тенниса в Екатеринбурге: залы, столы, тренеры, формат занятий, правила посещения. 5+ лет опыта, 500+ учеников." />
+        <meta name="description" content="Клуб настольного тенниса «Топ-Спин» в Екатеринбурге: залы, тренеры, формат занятий, турниры и условия посещения." />
         <link rel="canonical" href="https://xn--h1akbeale.xn--p1ai/about" />
       </Helmet>
       <div className="min-h-screen bg-background">
         <Header />
         <main className="pt-24">
-          <About />
+          <About headingLevel={1} />
         </main>
         <Footer />
         <BookingModal />

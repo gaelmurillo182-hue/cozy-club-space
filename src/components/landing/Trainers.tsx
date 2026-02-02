@@ -88,7 +88,13 @@ const trainers = [
   },
 ];
 
-export function Trainers() {
+interface TrainersProps {
+  headingLevel?: 1 | 2;
+}
+
+export function Trainers({ headingLevel = 2 }: TrainersProps) {
+  const Heading = headingLevel === 1 ? "h1" : "h2";
+
   return (
     <section id="trainers" className="py-20 md:py-32 relative">
       {/* Background */}
@@ -100,10 +106,10 @@ export function Trainers() {
           <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
             Наша команда
           </span>
-          <h1 className="text-3xl md:text-5xl font-bold font-display mb-6">
+          <Heading className="text-3xl md:text-5xl font-bold font-display mb-6">
             Профессиональные{" "}
             <span className="text-gradient-gold">тренеры</span>
-          </h1>
+          </Heading>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Наши тренеры — опытные спортсмены и педагоги, которые помогут вам
             достичь ваших целей в настольном теннисе.

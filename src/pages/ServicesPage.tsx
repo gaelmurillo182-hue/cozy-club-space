@@ -9,14 +9,14 @@ const ServicesPage = () => {
   return (
     <BookingProvider>
       <Helmet>
-        <title>Услуги клуба настольного тенниса — тренировки, турниры, аренда</title>
-        <meta name="description" content="Индивидуальные и групповые тренировки, детские занятия, турниры с рейтингом TTWR, аренда столов. Цены от 500₽ в Екатеринбурге." />
+        <title>Услуги клуба настольного тенниса в Екатеринбурге — «Топ-Спин»</title>
+        <meta name="description" content="Тренировки для взрослых и детей, турниры TTWR, свободная игра и аренда столов. Запись онлайн." />
         <link rel="canonical" href="https://xn--h1akbeale.xn--p1ai/services" />
       </Helmet>
       <div className="min-h-screen bg-background">
         <Header />
         <main className="pt-24">
-          <Services />
+          <Services headingLevel={1} />
         </main>
         <Footer />
         <BookingModal />

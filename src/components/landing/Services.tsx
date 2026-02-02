@@ -60,8 +60,13 @@ const services = [
   },
 ];
 
-export function Services() {
+interface ServicesProps {
+  headingLevel?: 1 | 2;
+}
+
+export function Services({ headingLevel = 2 }: ServicesProps) {
   const { openBooking } = useBooking();
+  const Heading = headingLevel === 1 ? "h1" : "h2";
 
   return (
     <section id="services" className="py-20 md:py-32 relative">
@@ -74,10 +79,10 @@ export function Services() {
           <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
             Наши услуги
           </span>
-          <h1 className="text-3xl md:text-5xl font-bold font-display mb-6">
+          <Heading className="text-3xl md:text-5xl font-bold font-display mb-6">
             Выберите свой{" "}
             <span className="text-gradient-gold">формат</span>
-          </h1>
+          </Heading>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Турниры, тренировки, свободная игра — у нас есть всё для любителей
             и профессионалов настольного тенниса.

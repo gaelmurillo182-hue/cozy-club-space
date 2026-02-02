@@ -9,14 +9,14 @@ const TrainersPage = () => {
   return (
     <BookingProvider>
       <Helmet>
-        <title>Тренеры по настольному теннису — опыт, специализация, запись</title>
-        <meta name="description" content="Профили тренеров клуба «Топ-Спин»: мастера спорта, КМС, призёры чемпионатов России. Кому подходит, как записаться на занятие." />
+        <title>Тренеры по настольному теннису — «Топ-Спин», Екатеринбург</title>
+        <meta name="description" content="Профили тренеров клуба: опыт, достижения, специализация и контакты. Поможем подобрать тренера под ваш уровень." />
         <link rel="canonical" href="https://xn--h1akbeale.xn--p1ai/trainers" />
       </Helmet>
       <div className="min-h-screen bg-background">
         <Header />
         <main className="pt-24">
-          <Trainers />
+          <Trainers headingLevel={1} />
         </main>
         <Footer />
         <BookingModal />
