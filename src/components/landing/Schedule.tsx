@@ -57,16 +57,12 @@ export function Schedule() {
             Расписание
           </span>
           <h1 className="text-3xl md:text-5xl font-bold font-display mb-6">
-            Расписание
+            Расписание{" "}
+            <span className="text-gradient-gold">занятий</span>
           </h1>
-          <p className="text-muted-foreground text-lg max-w-3xl mx-auto mb-8">
-            Мы проводим тренировки и турниры каждый день недели. Детские секции работают 
-            в понедельник, среду и пятницу, групповые занятия для взрослых — по понедельникам 
-            и средам. Турниры с рейтингом TTWR проходят по выходным.
-          </p>
-          <p className="text-muted-foreground max-w-3xl mx-auto">
-            Свободная игра доступна в любой день с 09:00 до 22:00 — просто забронируйте 
-            стол через нашу систему бесконтактного доступа или позвоните нам.
+          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+            Актуальное расписание тренировок и турниров. Запись на турниры
+            осуществляется через Telegram-канал клуба.
           </p>
         </div>
 
@@ -134,34 +130,6 @@ export function Schedule() {
               <strong className="text-foreground">Бесконтактный доступ:</strong> У нас работает система 
               бесконтактного доступа для удобного бронирования столов — приходите и играйте в любое время!
             </p>
-          </div>
-        </div>
-
-        {/* FAQ */}
-        <div className="mt-16">
-          <h2 className="text-2xl md:text-3xl font-bold font-display text-center mb-10">
-            Вопросы о <span className="text-gradient-gold">расписании</span>
-          </h2>
-          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-            {[
-              {
-                q: "Как записаться на турнир?",
-                a: "Запись на турниры осуществляется через наш Telegram-канал @knttopspin. Публикуем анонсы за 2-3 дня до мероприятия."
-              },
-              {
-                q: "Можно ли перенести тренировку?",
-                a: "Да, предупредите нас минимум за 3 часа до занятия, и мы подберём другое время."
-              },
-              {
-                q: "Что такое рейтинг TTWR?",
-                a: "TTWR — международная система рейтинга настольного тенниса. Результаты всех наших турниров учитываются в этой системе."
-              },
-            ].map((faq) => (
-              <div key={faq.q} className="glass-card rounded-xl p-5">
-                <h3 className="font-semibold mb-2">{faq.q}</h3>
-                <p className="text-muted-foreground text-sm">{faq.a}</p>
-              </div>
-            ))}
           </div>
         </div>
       </div>
