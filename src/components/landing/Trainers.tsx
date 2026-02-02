@@ -100,13 +100,18 @@ export function Trainers() {
           <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
             Наша команда
           </span>
-          <h2 className="text-3xl md:text-5xl font-bold font-display mb-6">
-            Профессиональные{" "}
-            <span className="text-gradient-gold">тренеры</span>
-          </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Наши тренеры — опытные спортсмены и педагоги, которые помогут вам
-            достичь ваших целей в настольном теннисе.
+          <h1 className="text-3xl md:text-5xl font-bold font-display mb-6">
+            Тренеры
+          </h1>
+          <p className="text-muted-foreground text-lg max-w-3xl mx-auto mb-8">
+            В клубе «Топ-Спин» работают профессиональные тренеры — мастера спорта, 
+            кандидаты в мастера спорта, призёры чемпионатов России и УрФО. Каждый из них 
+            имеет опыт работы с учениками разного возраста и уровня подготовки.
+          </p>
+          <p className="text-muted-foreground max-w-3xl mx-auto">
+            Наши тренеры помогут вам освоить технику игры, улучшить физическую форму 
+            и подготовиться к соревнованиям. Выберите тренера и запишитесь на индивидуальное 
+            или групповое занятие.
           </p>
         </div>
 
@@ -179,6 +184,72 @@ export function Trainers() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* How to choose */}
+        <div className="mt-20 grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div className="glass-card rounded-2xl p-6">
+            <h2 className="text-xl font-semibold font-display mb-4">Как выбрать тренера</h2>
+            <ul className="space-y-3 text-muted-foreground">
+              <li className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                Для детей — выбирайте тренеров с опытом работы с младшими возрастами
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                Для подготовки к турнирам — тренеры с рейтингом и соревновательным опытом
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                Для спарринга — Александр Тютрюмов, действующий спортсмен с высоким рейтингом
+              </li>
+            </ul>
+          </div>
+          <div className="glass-card rounded-2xl p-6">
+            <h2 className="text-xl font-semibold font-display mb-4">Как записаться</h2>
+            <ul className="space-y-3 text-muted-foreground">
+              <li className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                Позвоните тренеру напрямую по номеру из карточки
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                Напишите в Telegram — контакт указан в профиле
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                Оставьте заявку на сайте — мы подберём подходящего тренера
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        {/* FAQ */}
+        <div className="mt-20">
+          <h2 className="text-2xl md:text-3xl font-bold font-display text-center mb-10">
+            Вопросы о <span className="text-gradient-gold">тренерах</span>
+          </h2>
+          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+            {[
+              {
+                q: "Можно ли поменять тренера?",
+                a: "Да, вы можете попробовать занятия с разными тренерами и выбрать того, с кем комфортнее работать."
+              },
+              {
+                q: "Сколько стоит индивидуальная тренировка?",
+                a: "Стоимость зависит от тренера — от 1600₽ до 2500₽ за час. Точные цены указаны в карточках тренеров."
+              },
+              {
+                q: "Можно ли заниматься вдвоём с одним тренером?",
+                a: "Да, доступен формат сплит-тренировки для двух человек. Уточняйте стоимость у выбранного тренера."
+              },
+            ].map((faq) => (
+              <div key={faq.q} className="glass-card rounded-xl p-5">
+                <h3 className="font-semibold mb-2">{faq.q}</h3>
+                <p className="text-muted-foreground text-sm">{faq.a}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

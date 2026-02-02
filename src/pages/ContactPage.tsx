@@ -9,8 +9,8 @@ const ContactPage = () => {
   return (
     <BookingProvider>
       <Helmet>
-        <title>Контакты — Клуб настольного тенниса «Топ-Спин» в Екатеринбурге</title>
-        <meta name="description" content="Клуб «Топ-Спин»: ул. Тверитина 45, 3 этаж (ТЦ Максидом). Телефон +7 (901) 454-20-35. Работаем ежедневно с 09:00 до 22:00." />
+        <title>Контакты клуба «Топ-Спин» — адрес, телефон, как добраться</title>
+        <meta name="description" content="Адрес: ул. Тверитина 45, 3 этаж (ТЦ Максидом). Телефон +7 (901) 454-20-35. Часы работы, мессенджеры и схема проезда." />
         <link rel="canonical" href="https://xn--h1akbeale.xn--p1ai/contact" />
       </Helmet>
       <div className="min-h-screen bg-background">

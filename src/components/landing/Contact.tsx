@@ -72,13 +72,17 @@ export function Contact() {
           <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
             Контакты
           </span>
-          <h2 className="text-3xl md:text-5xl font-bold font-display mb-6">
-            Свяжитесь{" "}
-            <span className="text-gradient-gold">с нами</span>
-          </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Оставьте заявку и мы свяжемся с вами для записи на тренировку
-            или ответим на любые вопросы.
+          <h1 className="text-3xl md:text-5xl font-bold font-display mb-6">
+            Контакты
+          </h1>
+          <p className="text-muted-foreground text-lg max-w-3xl mx-auto mb-8">
+            Клуб настольного тенниса «Топ-Спин» расположен в ТЦ «Максидом» на третьем этаже. 
+            Добраться можно на общественном транспорте до остановки «Тверитина» или на личном 
+            автомобиле — рядом есть бесплатная парковка.
+          </p>
+          <p className="text-muted-foreground max-w-3xl mx-auto">
+            Мы работаем ежедневно с 09:00 до 22:00 без выходных. Позвоните нам, напишите 
+            в мессенджер или оставьте заявку — ответим в течение часа.
           </p>
         </div>
 
@@ -269,6 +273,34 @@ export function Contact() {
                 Нажимая кнопку, вы соглашаетесь с обработкой персональных данных
               </p>
             </form>
+          </div>
+        </div>
+
+        {/* FAQ */}
+        <div className="mt-20">
+          <h2 className="text-2xl md:text-3xl font-bold font-display text-center mb-10">
+            Как <span className="text-gradient-gold">добраться</span>
+          </h2>
+          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+            {[
+              {
+                q: "Как добраться на общественном транспорте?",
+                a: "Остановка «Тверитина» — автобусы 18, 50, 54. От остановки 3 минуты пешком до ТЦ «Максидом»."
+              },
+              {
+                q: "Есть ли парковка?",
+                a: "Да, бесплатная парковка ТЦ «Максидом». Вход в клуб с торца здания, 3 этаж."
+              },
+              {
+                q: "Как найти вход в клуб?",
+                a: "Вход со стороны улицы Тверитина. Поднимитесь на 3 этаж — клуб находится рядом с лифтом."
+              },
+            ].map((faq) => (
+              <div key={faq.q} className="glass-card rounded-xl p-5">
+                <h3 className="font-semibold mb-2">{faq.q}</h3>
+                <p className="text-muted-foreground text-sm">{faq.a}</p>
+              </div>
+            ))}
           </div>
         </div>
       </div>

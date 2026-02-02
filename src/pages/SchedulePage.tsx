@@ -9,8 +9,8 @@ const SchedulePage = () => {
   return (
     <BookingProvider>
       <Helmet>
-        <title>Расписание занятий — Клуб настольного тенниса «Топ-Спин»</title>
-        <meta name="description" content="Расписание тренировок и турниров клуба «Топ-Спин». Детские секции, взрослые группы, одиночные и парные турниры с рейтингом TTWR." />
+        <title>Расписание тренировок и турниров — клуб «Топ-Спин»</title>
+        <meta name="description" content="Актуальное расписание занятий для взрослых и детей, турниры и свободная игра. Тренировки в удобное время в Екатеринбурге." />
         <link rel="canonical" href="https://xn--h1akbeale.xn--p1ai/schedule" />
       </Helmet>
       <div className="min-h-screen bg-background">
