@@ -10,10 +10,16 @@ import { Contact } from "@/components/landing/Contact";
 import { Footer } from "@/components/landing/Footer";
 import { BookingProvider } from "@/contexts/BookingContext";
 import { BookingModal } from "@/components/BookingModal";
+import { Helmet } from "react-helmet-async";
 
 const Index = () => {
   return (
     <BookingProvider>
+      <Helmet>
+        <title>Топ-Спин — Клуб настольного тенниса в Екатеринбурге</title>
+        <meta name="description" content="Клуб настольного тенниса «Топ-Спин» в Екатеринбурге. Тренировки для детей и взрослых, турниры с рейтингом TTWR, профессиональные тренеры. Запишитесь на занятие!" />
+        <link rel="canonical" href="https://xn--h1akbeale.xn--p1ai/" />
+      </Helmet>
       <div className="min-h-screen bg-background">
         <Header />
         <main>
