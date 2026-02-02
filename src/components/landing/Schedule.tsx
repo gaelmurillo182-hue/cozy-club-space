@@ -22,6 +22,10 @@ const scheduleData = [
     ],
   },
   {
+    day: "Четверг",
+    events: [],
+  },
+  {
     day: "Пятница",
     events: [
       { time: "16:00-17:30", title: "Детская секция", note: "" },
