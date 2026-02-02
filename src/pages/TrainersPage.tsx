@@ -9,8 +9,8 @@ const TrainersPage = () => {
   return (
     <BookingProvider>
       <Helmet>
-        <title>Тренеры — Клуб настольного тенниса «Топ-Спин» в Екатеринбурге</title>
-        <meta name="description" content="Профессиональные тренеры клуба «Топ-Спин»: мастера спорта, призёры чемпионатов России и УрФО. Индивидуальные и групповые занятия." />
+        <title>Тренеры по настольному теннису — опыт, специализация, запись</title>
+        <meta name="description" content="Профили тренеров клуба «Топ-Спин»: мастера спорта, КМС, призёры чемпионатов России. Кому подходит, как записаться на занятие." />
         <link rel="canonical" href="https://xn--h1akbeale.xn--p1ai/trainers" />
       </Helmet>
       <div className="min-h-screen bg-background">

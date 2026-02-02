@@ -74,13 +74,18 @@ export function Services() {
           <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
             Наши услуги
           </span>
-          <h2 className="text-3xl md:text-5xl font-bold font-display mb-6">
-            Выберите свой{" "}
-            <span className="text-gradient-gold">формат</span>
-          </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Турниры, тренировки, свободная игра — у нас есть всё для любителей
-            и профессионалов настольного тенниса.
+          <h1 className="text-3xl md:text-5xl font-bold font-display mb-6">
+            Услуги
+          </h1>
+          <p className="text-muted-foreground text-lg max-w-3xl mx-auto mb-8">
+            В клубе «Топ-Спин» представлен полный спектр услуг для любителей и профессионалов 
+            настольного тенниса. Мы проводим регулярные турниры с международным рейтингом TTWR, 
+            индивидуальные и групповые тренировки для детей и взрослых.
+          </p>
+          <p className="text-muted-foreground max-w-3xl mx-auto">
+            Каждый найдёт формат по душе: участие в соревнованиях, занятия с тренером 
+            или свободная игра с друзьями. Всё оборудование включено в стоимость, 
+            дополнительно оплачивается только прокат ракеток.
           </p>
         </div>
 
@@ -150,6 +155,72 @@ export function Services() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Who it's for */}
+        <div className="mt-20 grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div className="glass-card rounded-2xl p-6">
+            <h2 className="text-xl font-semibold font-display mb-4">Кому подходит</h2>
+            <ul className="space-y-3 text-muted-foreground">
+              <li className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                Детям от 6 лет — развитие координации и спортивных навыков
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                Взрослым любого уровня — от новичков до профессионалов
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                Компаниям — корпоративные турниры и тимбилдинг
+              </li>
+            </ul>
+          </div>
+          <div className="glass-card rounded-2xl p-6">
+            <h2 className="text-xl font-semibold font-display mb-4">Что входит в стоимость</h2>
+            <ul className="space-y-3 text-muted-foreground">
+              <li className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                Использование профессионального стола
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                Мячи для игры и тренировок
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                Доступ в комфортную зону отдыха
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        {/* FAQ */}
+        <div className="mt-20">
+          <h2 className="text-2xl md:text-3xl font-bold font-display text-center mb-10">
+            Вопросы об <span className="text-gradient-gold">услугах</span>
+          </h2>
+          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+            {[
+              {
+                q: "Можно ли прийти без записи?",
+                a: "Да, но лучше забронировать время заранее — особенно в вечерние часы и выходные, когда столы быстро разбирают."
+              },
+              {
+                q: "Как проходят турниры?",
+                a: "Турниры проводятся по системе плей-офф или круговой. Все результаты учитываются в международном рейтинге TTWR."
+              },
+              {
+                q: "Можно ли прийти со своим партнёром?",
+                a: "Да, на свободную игру и парные турниры можно приходить со своим партнёром или найти его на месте."
+              },
+            ].map((faq) => (
+              <div key={faq.q} className="glass-card rounded-xl p-5">
+                <h3 className="font-semibold mb-2">{faq.q}</h3>
+                <p className="text-muted-foreground text-sm">{faq.a}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
