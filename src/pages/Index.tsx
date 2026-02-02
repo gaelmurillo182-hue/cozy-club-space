@@ -56,6 +56,7 @@ const Index = () => {
       <Helmet>
         <title>Топ-Спин — Клуб настольного тенниса в Екатеринбурге</title>
         <meta name="description" content="Клуб настольного тенниса «Топ-Спин» в Екатеринбурге. Тренировки для детей и взрослых, турниры с рейтингом TTWR, профессиональные тренеры. Запишитесь на занятие!" />
+        <meta name="yandex-verification" content="57d235d3cd8f7a11" />
         <link rel="canonical" href="https://xn--h1akbeale.xn--p1ai/" />
         <script type="application/ld+json">
           {JSON.stringify(jsonLd)}
