@@ -6,7 +6,7 @@ import { Schedule } from "@/components/landing/Schedule";
 import { Trainers } from "@/components/landing/Trainers";
 import { Subscriptions } from "@/components/landing/Subscriptions";
 import { Corporate } from "@/components/landing/Corporate";
-import { Reviews } from "@/components/landing/Reviews";
+
 import { Contact } from "@/components/landing/Contact";
 import { Footer } from "@/components/landing/Footer";
 import { BookingProvider } from "@/contexts/BookingContext";
@@ -73,7 +73,7 @@ const Index = () => {
           <Trainers headingLevel={2} />
           <Subscriptions headingLevel={2} />
           <Corporate />
-          <Reviews />
+          
           <Contact headingLevel={2} />
         </main>
         <Footer />

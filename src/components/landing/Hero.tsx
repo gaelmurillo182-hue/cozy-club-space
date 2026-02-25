@@ -75,6 +75,18 @@ export function Hero() {
             </Button>
           </div>
 
+          {/* Yandex rating badge */}
+          <div className="mb-8">
+            <iframe
+              src="https://yandex.ru/sprav/widget/rating-badge/62850226392?type=rating"
+              width="150"
+              height="50"
+              frameBorder="0"
+              title="Рейтинг на Яндекс Картах"
+              loading="lazy"
+            />
+          </div>
+
           {/* Social links */}
           <div className="flex items-center gap-6 mb-12">
             <a
