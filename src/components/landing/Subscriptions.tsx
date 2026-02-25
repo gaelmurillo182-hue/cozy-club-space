@@ -11,7 +11,7 @@ const subscriptions = [
     pricePerVisit: "800",
     features: [
       "4 посещения",
-      "Любые занятия",
+      "Групповое занятие",
       "Инвентарь включён",
     ],
     popular: false,
