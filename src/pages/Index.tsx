@@ -3,6 +3,7 @@ import { Hero } from "@/components/landing/Hero";
 import { About } from "@/components/landing/About";
 import { Services } from "@/components/landing/Services";
 import { Schedule } from "@/components/landing/Schedule";
+import { Hall } from "@/components/landing/Hall";
 import { Trainers } from "@/components/landing/Trainers";
 import { Subscriptions } from "@/components/landing/Subscriptions";
 import { Corporate } from "@/components/landing/Corporate";
@@ -70,6 +71,7 @@ const Index = () => {
           <About headingLevel={2} />
           <Services headingLevel={2} />
           <Schedule headingLevel={2} />
+          <Hall headingLevel={2} />
           <Trainers headingLevel={2} />
           <Subscriptions headingLevel={2} />
           <Corporate />
