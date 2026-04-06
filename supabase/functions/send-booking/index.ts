@@ -140,7 +140,7 @@ const handler = async (req: Request): Promise<Response> => {
       `;
     }
 
-    console.log("Sending email to Artemkin1998@bk.ru");
+    console.log("Sending email to artemkin1998@bk.ru");
 
     const emailResponse = await resend.emails.send({
       from: "Топ-Спин <onboarding@resend.dev>",
