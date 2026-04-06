@@ -144,7 +144,7 @@ const handler = async (req: Request): Promise<Response> => {
 
     const emailResponse = await resend.emails.send({
       from: "Топ-Спин <onboarding@resend.dev>",
-      to: ["Artemkin1998@bk.ru"],
+      to: ["artemkin1998@bk.ru"],
       subject,
       html: htmlContent,
     });
