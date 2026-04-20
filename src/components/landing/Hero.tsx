@@ -68,9 +68,9 @@ export function Hero() {
               asChild
               className="border-primary/50 text-primary hover:bg-primary/10 font-semibold text-lg px-8 py-6"
             >
-              <a href="tel:+79014542035">
+              <a href="tel:+79193926281">
                 <Phone className="mr-2 h-5 w-5" />
-                +7 (901) 454-20-35
+                +7 (919) 392-62-81
               </a>
             </Button>
           </div>
@@ -112,7 +112,7 @@ export function Hero() {
               <span className="font-medium">ВКонтакте</span>
             </a>
             <a
-              href="https://wa.me/79126195727"
+              href="https://wa.me/79193926281"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"

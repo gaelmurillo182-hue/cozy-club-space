@@ -26,7 +26,7 @@ const Index = () => {
     "name": "Топ-Спин",
     "description": "Клуб настольного тенниса «Топ-Спин» в Екатеринбурге: тренировки для детей и взрослых, турниры TTWR, свободная игра, абонементы.",
     "url": `${siteUrl}/`,
-    "telephone": "+7-901-454-20-35",
+    "telephone": "+7-919-392-62-81",
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "RU",

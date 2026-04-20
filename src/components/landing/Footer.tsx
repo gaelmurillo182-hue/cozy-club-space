@@ -60,11 +60,11 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="tel:+79014542035"
+                  href="tel:+79193926281"
                   className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
                 >
                   <Phone className="w-4 h-4 text-primary" />
-                  +7 (901) 454-20-35
+                  +7 (919) 392-62-81
                 </a>
               </li>
               <li>
@@ -101,7 +101,7 @@ export function Footer() {
                 </svg>
               </a>
               <a
-                href="https://wa.me/79126195727"
+                href="https://wa.me/79193926281"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-secondary/50 flex items-center justify-center hover:bg-primary/20 transition-colors"
