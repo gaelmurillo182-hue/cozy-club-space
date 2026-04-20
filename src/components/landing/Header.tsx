@@ -63,11 +63,11 @@ export function Header() {
           {/* Phone & CTA */}
           <div className="hidden lg:flex items-center gap-4">
             <a
-              href="tel:+79014542035"
+              href="tel:+79193926281"
               className="flex items-center gap-2 text-foreground hover:text-primary transition-colors"
             >
               <Phone className="h-4 w-4" />
-              <span className="font-medium">+7 (901) 454-20-35</span>
+              <span className="font-medium">+7 (919) 392-62-81</span>
             </a>
             <Button
               onClick={openBooking}
@@ -100,11 +100,11 @@ export function Header() {
                 </button>
               ))}
               <a
-                href="tel:+79014542035"
+                href="tel:+79193926281"
                 className="flex items-center gap-2 text-primary font-medium"
               >
                 <Phone className="h-4 w-4" />
-                +7 (901) 454-20-35
+                +7 (919) 392-62-81
               </a>
               <Button
                 onClick={() => {

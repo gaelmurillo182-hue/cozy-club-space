@@ -116,10 +116,10 @@ export function Contact({ headingLevel = 2 }: ContactProps) {
                 <div>
                     <p className="font-medium mb-1">Телефон</p>
                     <a
-                      href="tel:+79014542035"
+                      href="tel:+79193926281"
                       className="text-primary hover:underline"
                     >
-                      +7 (901) 454-20-35
+                      +7 (919) 392-62-81
                     </a>
                   </div>
                 </div>
