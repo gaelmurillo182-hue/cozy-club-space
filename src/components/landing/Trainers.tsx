@@ -1,4 +1,5 @@
 import { Award, Star, Phone } from "lucide-react";
+import { trackGoal } from "@/lib/metrika";
 
 import veraSmirnova from "@/assets/trainers/vera-smirnova.png";
 import polinaDegtyareva from "@/assets/trainers/polina-degtyareva.png";

@@ -1,4 +1,5 @@
 import { Calendar, Clock, Info } from "lucide-react";
+import { trackGoal } from "@/lib/metrika";
 
 const scheduleData = [
   {
