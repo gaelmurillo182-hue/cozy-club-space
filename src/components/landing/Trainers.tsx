@@ -1,4 +1,5 @@
 import { Award, Star, Phone } from "lucide-react";
+import { trackGoal } from "@/lib/metrika";
 
 import veraSmirnova from "@/assets/trainers/vera-smirnova.png";
 import polinaDegtyareva from "@/assets/trainers/polina-degtyareva.png";
@@ -163,6 +164,7 @@ export function Trainers({ headingLevel = 2 }: TrainersProps) {
                 <div className="pt-4 border-t border-border/30">
                   <a
                     href={`tel:${trainer.phone.replace(/[\s\-\(\)]/g, "")}`}
+                    onClick={() => trackGoal("click_phone")}
                     className="flex items-center gap-2 text-sm text-primary hover:underline"
                   >
                     <Phone className="w-4 h-4" />
@@ -171,6 +173,7 @@ export function Trainers({ headingLevel = 2 }: TrainersProps) {
                   {trainer.telegram && (
                     <a
                       href={`https://t.me/${trainer.telegram.replace("@", "")}`}
+                      onClick={() => trackGoal("click_telegram")}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center gap-2 text-sm text-primary hover:underline mt-2"

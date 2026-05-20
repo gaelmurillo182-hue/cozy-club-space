@@ -1,4 +1,5 @@
 import { Calendar, Clock, Info } from "lucide-react";
+import { trackGoal } from "@/lib/metrika";
 
 const scheduleData = [
   {
@@ -115,6 +116,7 @@ export function Schedule({ headingLevel = 2 }: ScheduleProps) {
               на наш{" "}
               <a
                 href="https://t.me/knttopspin"
+                onClick={() => trackGoal("click_telegram")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-primary hover:underline"
