@@ -1,4 +1,5 @@
 import { createContext, useContext, useState, ReactNode } from "react";
+import { trackGoal } from "@/lib/metrika";
 
 interface BookingContextType {
   isBookingOpen: boolean;
@@ -11,7 +12,10 @@ const BookingContext = createContext<BookingContextType | undefined>(undefined);
 export function BookingProvider({ children }: { children: ReactNode }) {
   const [isBookingOpen, setIsBookingOpen] = useState(false);
 
-  const openBooking = () => setIsBookingOpen(true);
+  const openBooking = () => {
+    trackGoal("click_booking");
+    setIsBookingOpen(true);
+  };
   const closeBooking = () => setIsBookingOpen(false);
 
   return (
