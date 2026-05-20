@@ -1,6 +1,7 @@
 import { ArrowDown, MessageCircle, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useBooking } from "@/contexts/BookingContext";
+import { trackGoal } from "@/lib/metrika";
 import logo from "@/assets/logo.png";
 
 export function Hero() {
@@ -68,7 +69,7 @@ export function Hero() {
               asChild
               className="border-primary/50 text-primary hover:bg-primary/10 font-semibold text-lg px-8 py-6"
             >
-              <a href="tel:+79193926281">
+              <a href="tel:+79193926281" onClick={() => trackGoal("click_phone")}>
                 <Phone className="mr-2 h-5 w-5" />
                 +7 (919) 392-62-81
               </a>
@@ -91,6 +92,7 @@ export function Hero() {
           <div className="flex items-center gap-6 mb-12">
             <a
               href="https://t.me/knttopspin"
+              onClick={() => trackGoal("click_telegram")}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
@@ -102,6 +104,7 @@ export function Hero() {
             </a>
             <a
               href="https://vk.ru/knttopspin"
+              onClick={() => trackGoal("click_vk")}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
@@ -113,6 +116,7 @@ export function Hero() {
             </a>
             <a
               href="https://wa.me/79193926281"
+              onClick={() => trackGoal("click_whatsapp")}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"

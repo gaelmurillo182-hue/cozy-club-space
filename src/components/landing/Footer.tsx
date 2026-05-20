@@ -1,4 +1,5 @@
 import { MapPin, Phone, Mail } from "lucide-react";
+import { trackGoal } from "@/lib/metrika";
 import logo from "@/assets/logo.png";
 
 export function Footer() {
@@ -61,6 +62,7 @@ export function Footer() {
               <li>
                 <a
                   href="tel:+79193926281"
+                  onClick={() => trackGoal("click_phone")}
                   className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
                 >
                   <Phone className="w-4 h-4 text-primary" />
@@ -70,6 +72,7 @@ export function Footer() {
               <li>
                 <a
                   href="mailto:artemkin1998@bk.ru"
+                  onClick={() => trackGoal("click_email")}
                   className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
                 >
                   <Mail className="w-4 h-4 text-primary" />
@@ -82,6 +85,7 @@ export function Footer() {
             <div className="flex gap-4 mt-6">
               <a
                 href="https://t.me/knttopspin"
+                onClick={() => trackGoal("click_telegram")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-secondary/50 flex items-center justify-center hover:bg-primary/20 transition-colors"
@@ -92,6 +96,7 @@ export function Footer() {
               </a>
               <a
                 href="https://vk.ru/knttopspin"
+                onClick={() => trackGoal("click_vk")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-secondary/50 flex items-center justify-center hover:bg-primary/20 transition-colors"
@@ -102,6 +107,7 @@ export function Footer() {
               </a>
               <a
                 href="https://wa.me/79193926281"
+                onClick={() => trackGoal("click_whatsapp")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-secondary/50 flex items-center justify-center hover:bg-primary/20 transition-colors"

@@ -6,6 +6,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
+import { trackGoal } from "@/lib/metrika";
 
 interface ContactProps {
   headingLevel?: 1 | 2;
@@ -117,6 +118,7 @@ export function Contact({ headingLevel = 2 }: ContactProps) {
                     <p className="font-medium mb-1">Телефон</p>
                     <a
                       href="tel:+79193926281"
+                      onClick={() => trackGoal("click_phone")}
                       className="text-primary hover:underline"
                     >
                       +7 (919) 392-62-81
@@ -144,6 +146,7 @@ export function Contact({ headingLevel = 2 }: ContactProps) {
                     <p className="font-medium mb-1">Telegram-канал</p>
                     <a
                       href="https://t.me/knttopspin"
+                      onClick={() => trackGoal("click_telegram")}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-primary hover:underline"
@@ -163,6 +166,7 @@ export function Contact({ headingLevel = 2 }: ContactProps) {
                     <p className="font-medium mb-1">ВКонтакте</p>
                     <a
                       href="https://vk.ru/knttopspin"
+                      onClick={() => trackGoal("click_vk")}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-primary hover:underline"

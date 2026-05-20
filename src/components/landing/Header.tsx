@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useBooking } from "@/contexts/BookingContext";
+import { trackGoal } from "@/lib/metrika";
 import logo from "@/assets/logo.png";
 
 const navLinks = [
@@ -64,6 +65,7 @@ export function Header() {
           <div className="hidden lg:flex items-center gap-4">
             <a
               href="tel:+79193926281"
+              onClick={() => trackGoal("click_phone")}
               className="flex items-center gap-2 text-foreground hover:text-primary transition-colors"
             >
               <Phone className="h-4 w-4" />
@@ -101,6 +103,7 @@ export function Header() {
               ))}
               <a
                 href="tel:+79193926281"
+                onClick={() => trackGoal("click_phone")}
                 className="flex items-center gap-2 text-primary font-medium"
               >
                 <Phone className="h-4 w-4" />
