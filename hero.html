@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cozy Club Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --accent: #5E0ED7;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* ── Hero container ── */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* ── Background video ── */
+    .bg-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    .nav,
+    .stats-row,
+    .bottom {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── Navigation ── */
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 20px 0;
+    }
+
+    /* ── Logo ── */
+    .logo {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .logo-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    /* ── Desktop nav links ── */
+    .nav-links {
+      display: none;
+      list-style: none;
+      gap: 32px;
+    }
+
+    .nav-link {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #000;
+      text-decoration: none;
+    }
+
+    .nav-link:hover {
+      opacity: 0.7;
+    }
+
+    /* ── Hamburger button ── */
+    .hamburger {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #000;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 16px;
+      height: 2px;
+      background: #fff;
+    }
+
+    /* ── Mobile menu overlay ── */
+    .mobile-menu {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+      transform: translateX(100%);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .mobile-menu.open {
+      transform: translateX(0);
+    }
+
+    .mobile-menu-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .close-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #000;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+    }
+
+    .mobile-nav-links {
+      display: flex;
+      flex-direction: column;
+      list-style: none;
+      gap: 32px;
+      margin-top: 64px;
+    }
+
+    .mobile-nav-link {
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #000;
+      text-decoration: none;
+    }
+
+    .mobile-nav-link:hover {
+      color: var(--accent);
+    }
+
+    .mobile-cta {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* ── Stats row ── */
+    .stats-row {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 32px 20px;
+    }
+
+    .stats-container {
+      display: flex;
+      gap: 20px;
+    }
+
+    .stat-item {
+      text-align: right;
+    }
+
+    .stat-number {
+      font-size: clamp(1.5rem, 5vw, 3.5rem);
+      font-weight: 600;
+      color: #000;
+      line-height: 1;
+    }
+
+    .stat-plus {
+      color: var(--accent);
+      font-size: 0.5em;
+      vertical-align: super;
+    }
+
+    .stat-label {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #000;
+      white-space: pre-line;
+      line-height: 1.3;
+      text-align: right;
+      margin-top: 4px;
+    }
+
+    /* ── Bottom section ── */
+    .bottom {
+      padding: 0 20px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* ── Row A: tagline + CTA ── */
+    .row-a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .tagline {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #000;
+      max-width: 130px;
+      line-height: 1.6;
+    }
+
+    .cta-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .cta-link:hover {
+      opacity: 0.8;
+    }
+
+    .cta-icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    /* ── Row B: description + heading ── */
+    .row-b {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .description {
+      width: 120px;
+      flex-shrink: 0;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #000;
+      line-height: 1.5;
+      text-align: left;
+    }
+
+    /* ── Main heading ── */
+    .heading {
+      text-align: right;
+    }
+
+    .heading-word-wrapper {
+      display: block;
+      overflow: hidden;
+    }
+
+    .heading-word {
+      display: block;
+      font-size: clamp(2rem, 9vw, 9rem);
+      line-height: 0.88;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: #000;
+      text-align: right;
+      transform: translateY(110%);
+    }
+
+    /* ── Responsive ── */
+    @media (min-width: 640px) {
+      .nav            { padding: 20px 32px 0; }
+      .stats-row      { padding: 32px 32px; }
+      .stats-container{ gap: 32px; }
+      .stat-label     { font-size: 12px; }
+      .bottom         { padding: 0 32px 32px; gap: 32px; }
+      .tagline        { font-size: 12px; max-width: 160px; }
+      .cta-link       { font-size: 20px; }
+      .cta-icon       { width: 22px; height: 22px; }
+      .row-b          { gap: 16px; }
+      .description    { width: 180px; font-size: 12px; }
+    }
+
+    @media (min-width: 768px) {
+      .nav            { padding: 24px 48px 0; }
+      .nav-links      { display: flex; }
+      .stats-row      { padding: 0 48px; }
+      .stats-container{ gap: 40px; }
+      .stat-label     { font-size: 14px; }
+      .bottom         { padding: 0 48px 48px; gap: 48px; }
+      .tagline        { font-size: 14px; max-width: 300px; }
+      .cta-link       { font-size: 24px; }
+      .row-b          { gap: 16px; }
+      .description    { width: 280px; font-size: 14px; text-align: right; }
+    }
+
+    /* ── Keyframe animations ── */
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(32px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(110%); }
+      to   { transform: translateY(0); }
+    }
+
+    .anim-fade-down {
+      animation: fadeDown 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .anim-fade-up {
+      animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .anim-slide-up {
+      animation: slideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+  </style>
+</head>
+<body>
+
+<section class="hero">
+
+  <!-- Background Video -->
+  <video class="bg-video" autoplay loop muted playsinline>
+    <source
+      src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260517_222138_3e3205be-3364-417b-a64a-bfe087acbec4.mp4"
+      type="video/mp4"
+    />
+  </video>
+
+  <!-- ── Navigation ── -->
+  <nav class="nav">
+
+    <div class="logo anim-fade-down" style="animation-delay:0s">
+      <div class="logo-dot"></div>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#" class="nav-link anim-fade-down" style="animation-delay:0.1s">Story</a></li>
+      <li><a href="#" class="nav-link anim-fade-down" style="animation-delay:0.2s">Expertise</a></li>
+      <li><a href="#" class="nav-link anim-fade-down" style="animation-delay:0.3s">Studios</a></li>
+      <li><a href="#" class="nav-link anim-fade-down" style="animation-delay:0.4s">Feedback</a></li>
+    </ul>
+
+    <button
+      class="hamburger anim-fade-down"
+      style="animation-delay:0.5s"
+      id="menuBtn"
+      aria-label="Open navigation menu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </nav>
+
+  <!-- ── Mobile Menu Overlay ── -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation">
+
+    <div class="mobile-menu-top">
+      <div class="logo">
+        <div class="logo-dot"></div>
+      </div>
+      <button class="close-btn" id="closeBtn" aria-label="Close navigation menu">
+        <!-- X icon -->
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2.5"
+             stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6"  y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <ul class="mobile-nav-links">
+      <li><a href="#" class="mobile-nav-link">Story</a></li>
+      <li><a href="#" class="mobile-nav-link">Expertise</a></li>
+      <li><a href="#" class="mobile-nav-link">Studios</a></li>
+      <li><a href="#" class="mobile-nav-link">Feedback</a></li>
+    </ul>
+
+    <a href="#" class="mobile-cta">
+      Work With Us
+      <!-- ArrowUpRight icon -->
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2.5"
+           stroke-linecap="round" stroke-linejoin="round">
+        <line x1="7" y1="17" x2="17" y2="7"/>
+        <polyline points="7 7 17 7 17 17"/>
+      </svg>
+    </a>
+
+  </div>
+
+  <!-- ── Stats Row ── -->
+  <div class="stats-row">
+    <div class="stats-container">
+
+      <div class="stat-item anim-fade-up" style="animation-delay:0.24s">
+        <div class="stat-number"><span class="stat-plus">+</span>300</div>
+        <div class="stat-label">CRAFTED&#10;BRANDS</div>
+      </div>
+
+      <div class="stat-item anim-fade-up" style="animation-delay:0.36s">
+        <div class="stat-number"><span class="stat-plus">+</span>200</div>
+        <div class="stat-label">DIGITAL&#10;PRODUCTS</div>
+      </div>
+
+      <div class="stat-item anim-fade-up" style="animation-delay:0.48s">
+        <div class="stat-number"><span class="stat-plus">+</span>100</div>
+        <div class="stat-label">VENTURES&#10;FUNDED</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── Bottom Section ── -->
+  <div class="bottom">
+
+    <!-- Row A: tagline + CTA -->
+    <div class="row-a">
+      <p class="tagline anim-fade-up" style="animation-delay:0.6s">
+        Shaping Bold /<br>Visions Into Power /<br>For Your Tribe
+      </p>
+      <a href="#" class="cta-link anim-fade-up" style="animation-delay:0.72s">
+        Work With Us
+        <svg class="cta-icon" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2.5"
+             stroke-linecap="round" stroke-linejoin="round">
+          <line x1="7" y1="17" x2="17" y2="7"/>
+          <polyline points="7 7 17 7 17 17"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Row B: description + main heading -->
+    <div class="row-b">
+
+      <div class="description anim-fade-up" style="animation-delay:0.84s">
+        Creative Studios Built Around Elevating Your Vision Into Striking Reality
+      </div>
+
+      <div class="heading">
+        <span class="heading-word-wrapper">
+          <span class="heading-word anim-slide-up" style="animation-delay:0.4s">Fearless</span>
+        </span>
+        <span class="heading-word-wrapper">
+          <span class="heading-word anim-slide-up" style="animation-delay:0.54s">Vision</span>
+        </span>
+        <span class="heading-word-wrapper">
+          <span class="heading-word anim-slide-up" style="animation-delay:0.68s">Delivered</span>
+        </span>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+  const menuBtn    = document.getElementById('menuBtn');
+  const closeBtn   = document.getElementById('closeBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  function openMenu() {
+    mobileMenu.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+  }
+
+  function closeMenu() {
+    mobileMenu.classList.remove('open');
+    document.body.style.overflow = '';
+    menuBtn.focus();
+  }
+
+  menuBtn.addEventListener('click', openMenu);
+  closeBtn.addEventListener('click', closeMenu);
+
+  // Close on any mobile nav link tap
+  mobileMenu.querySelectorAll('.mobile-nav-link, .mobile-cta').forEach(el => {
+    el.addEventListener('click', closeMenu);
+  });
+
+  // Close on Escape key
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+      closeMenu();
+    }
+  });
+</script>
+
+</body>
+</html>
