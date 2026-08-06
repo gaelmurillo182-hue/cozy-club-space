@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Separate git repository (own remote: gaelmurillo182-hue/smm)
+travel-smm-turi-online/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
