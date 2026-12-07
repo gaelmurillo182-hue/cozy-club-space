@@ -8,7 +8,7 @@ import doublesTournament from "@/assets/doubles-tournament.jpg";
 import adultTraining from "@/assets/adult-training.jpg";
 import beginnersTournament from "@/assets/beginners-tournament.jpg";
 
-const services = [
+const serviceData = [
   {
     icon: Trophy,
     title: "Одиночный турнир",
@@ -60,6 +60,8 @@ const services = [
   },
 ];
 
+const services = [serviceData[2], serviceData[3], serviceData[5], serviceData[0], serviceData[1], serviceData[4]];
+
 interface ServicesProps {
   headingLevel?: 1 | 2;
 }
@@ -69,91 +71,29 @@ export function Services({ headingLevel = 2 }: ServicesProps) {
   const Heading = headingLevel === 1 ? "h1" : "h2";
 
   return (
-    <section id="services" className="py-20 md:py-32 relative">
-      {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-secondary/20 to-transparent" />
-
-      <div className="container mx-auto px-4 relative z-10">
-        {/* Section header */}
-        <div className="text-center mb-16">
-          <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-            Наши услуги
-          </span>
-          <Heading className="text-3xl md:text-5xl font-bold font-display mb-6">
-            Выберите свой{" "}
-            <span className="text-gradient-gold">формат</span>
-          </Heading>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Турниры, тренировки, свободная игра — у нас есть всё для любителей
-            и профессионалов настольного тенниса.
-          </p>
+    <section id="services" className="py-16 md:py-24 border-b border-border">
+      <div className="container mx-auto px-4">
+        <div className="game-section-head">
+          <div><p className="game-section-kicker">01 / ФОРМАТЫ ИГРЫ</p><Heading>Найди свою <span className="text-primary">игру.</span></Heading></div>
+          <p>Тренируйтесь, участвуйте в турнирах или просто приходите играть с друзьями. Выбирайте формат под свой уровень и цели.</p>
         </div>
-
-        {/* Services grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {services.map((service) => (
-            <div
-              key={service.title}
-              className="group glass-card rounded-2xl overflow-hidden hover:border-primary/50 transition-all duration-300 flex flex-col"
-            >
-              {/* Image */}
-              {service.image && (
-                <div className="aspect-[16/10] overflow-hidden">
-                  <img 
-                    src={service.image} 
-                    alt={service.title}
-                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-              )}
-              
-              <div className="p-6 flex flex-col flex-grow">
-                {/* Icon */}
-                <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
-                  <service.icon className="h-7 w-7 text-primary" />
-                </div>
-
-                {/* Title & Price */}
-                <div className="flex items-start justify-between mb-3">
-                  <h3 className="text-xl font-semibold font-display">
-                    {service.title}
-                  </h3>
-                  <div className="text-right">
-                    <span className="text-2xl font-bold text-gradient-gold">
-                      {service.price}
-                    </span>
-                    <span className="text-muted-foreground text-sm block">руб.</span>
-                    {service.priceNote && (
-                      <span className="text-xs text-primary">{service.priceNote}</span>
-                    )}
-                  </div>
-                </div>
-
-                {/* Description */}
-                <p className="text-muted-foreground mb-4 flex-grow">
-                  {service.description}
-                </p>
-
-                {/* Features */}
-                <ul className="space-y-2 mb-6">
-                  {service.features.map((feature) => (
-                    <li key={feature} className="flex items-center text-sm">
-                      <span className="w-1.5 h-1.5 rounded-full bg-primary mr-2" />
-                      {feature}
-                    </li>
-                  ))}
-                </ul>
-
-                {/* CTA */}
-                <Button
-                  onClick={openBooking}
-                  variant="outline"
-                  className="w-full border-primary/50 text-primary hover:bg-primary hover:text-primary-foreground transition-all"
-                >
-                  Записаться
-                </Button>
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {services.map((service,index) => (
+            <article key={service.title} className="game-service-card">
+              <div className="game-service-photo">
+                <img src={service.image} alt={service.title} loading="lazy" decoding="async" />
+                <span className="game-service-index">{String(index+1).padStart(2,"0")} /</span>
               </div>
-            </div>
+              <div className="p-5 md:p-6 flex flex-col flex-grow">
+                <div className="flex items-start justify-between gap-3 mb-3">
+                  <h3 className="text-xl md:text-2xl font-bold font-display">{service.title}</h3>
+                  <div className="text-right shrink-0"><span className="text-2xl font-bold text-primary tabular-nums">{service.price} ₽</span>{service.priceNote && <span className="text-xs text-muted-foreground block">{service.priceNote}</span>}</div>
+                </div>
+                <p className="text-muted-foreground mb-4 flex-grow">{service.description}</p>
+                <ul className="flex flex-wrap gap-2 mb-6">{service.features.map(feature=><li className="border border-border px-2 py-1 text-xs text-muted-foreground" key={feature}>{feature}</li>)}</ul>
+                <Button onClick={openBooking} variant="outline" className="min-h-12 w-full border-primary/50 text-primary hover:bg-primary hover:text-primary-foreground">Записаться <span aria-hidden="true" className="ml-auto">↗</span></Button>
+              </div>
+            </article>
           ))}
         </div>
       </div>

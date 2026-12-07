@@ -68,10 +68,10 @@ const Index = () => {
         <Header />
         <main>
           <Hero />
-          <About headingLevel={2} />
           <Services headingLevel={2} />
-          <Schedule headingLevel={2} />
+          <About headingLevel={2} />
           <Hall headingLevel={2} />
+          <Schedule headingLevel={2} />
           <Trainers headingLevel={2} />
           <Subscriptions headingLevel={2} />
           <Corporate />

@@ -1,6 +1,6 @@
 import { MapPin, Phone, Mail } from "lucide-react";
 import { trackGoal } from "@/lib/metrika";
-import logo from "@/assets/logo.png";
+
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -11,7 +11,7 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-8 mb-12">
           {/* Logo & About */}
           <div className="md:col-span-2">
-            <img src={logo} alt="Топ-Спин" className="h-20 md:h-24 w-auto mb-4" />
+            <a href="/" className="game-wordmark mb-5" aria-label="Топ-Спин — главная">TOPSPIN<span className="text-primary">.</span></a>
             <p className="text-muted-foreground max-w-md">
               Клуб настольного тенниса «Топ-Спин» — это место, где каждый может
               открыть для себя увлекательный мир настольного тенниса. Приходите
@@ -26,12 +26,12 @@ export function Footer() {
             </h4>
             <ul className="space-y-2">
               {[
-                { href: "#about", label: "О клубе" },
-                { href: "#services", label: "Услуги" },
-                { href: "#schedule", label: "Расписание" },
-                { href: "#trainers", label: "Тренеры" },
-                { href: "#subscriptions", label: "Абонементы" },
-                { href: "#contact", label: "Контакты" },
+                { href: "/about", label: "О клубе" },
+                { href: "/services", label: "Услуги" },
+                { href: "/schedule", label: "Расписание" },
+                { href: "/trainers", label: "Тренеры" },
+                { href: "/subscriptions", label: "Абонементы" },
+                { href: "/contact", label: "Контакты" },
               ].map((link) => (
                 <li key={link.href}>
                   <a
@@ -84,7 +84,7 @@ export function Footer() {
             {/* Social */}
             <div className="flex gap-4 mt-6">
               <a
-                href="https://t.me/knttopspin"
+                aria-label="Telegram" href="https://t.me/knttopspin"
                 onClick={() => trackGoal("click_telegram")}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -95,7 +95,7 @@ export function Footer() {
                 </svg>
               </a>
               <a
-                href="https://vk.ru/knttopspin"
+                aria-label="ВКонтакте" href="https://vk.ru/knttopspin"
                 onClick={() => trackGoal("click_vk")}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -106,7 +106,7 @@ export function Footer() {
                 </svg>
               </a>
               <a
-                href="https://wa.me/79193926281"
+                aria-label="WhatsApp" href="https://wa.me/79193926281"
                 onClick={() => trackGoal("click_whatsapp")}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -120,6 +120,7 @@ export function Footer() {
           </div>
         </div>
 
+        <div className="game-footer-word" aria-hidden="true">TOPSPIN.</div>
         {/* Copyright */}
         <div className="pt-8 border-t border-border/30 text-center text-muted-foreground text-sm">
           <p>© {currentYear} Клуб настольного тенниса «Топ-Спин». Все права защищены.</p>
