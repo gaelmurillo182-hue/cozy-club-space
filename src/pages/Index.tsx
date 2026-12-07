@@ -14,8 +14,7 @@ import { BookingProvider } from "@/contexts/BookingContext";
 import { BookingModal } from "@/components/BookingModal";
 import { Helmet } from "react-helmet-async";
 
-const getSiteUrl = () =>
-  typeof window !== "undefined" ? window.location.origin : "https://xn--h1akbeale.xn--p1ai";
+const getSiteUrl = () => "https://xn--h1akbeale.xn--p1ai";
 
 const Index = () => {
   const siteUrl = getSiteUrl();

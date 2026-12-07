@@ -50,6 +50,7 @@ export function BookingModal() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (isSubmitting) return;
     
     if (!formData.agreement) {
       toast({
@@ -113,7 +114,7 @@ export function BookingModal() {
 
   return (
     <Dialog open={isBookingOpen} onOpenChange={(open) => !open && closeBooking()}>
-      <DialogContent className="sm:max-w-[500px] bg-card border-border p-0 overflow-hidden">
+      <DialogContent className="sm:max-w-[500px] bg-card border-border p-0 max-h-[90dvh] overflow-y-auto">
         <div className="p-6 md:p-8">
           <DialogHeader className="mb-6">
             <DialogTitle className="text-2xl md:text-3xl font-bold text-center text-foreground font-display">

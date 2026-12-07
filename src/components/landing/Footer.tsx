@@ -1,5 +1,6 @@
 import { MapPin, Phone, Mail } from "lucide-react";
 import { trackGoal } from "@/lib/metrika";
+import logo from "@/assets/logo.png";
 
 
 export function Footer() {
@@ -11,7 +12,7 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-8 mb-12">
           {/* Logo & About */}
           <div className="md:col-span-2">
-            <a href="/" className="game-wordmark mb-5" aria-label="Топ-Спин — главная">TOPSPIN<span className="text-primary">.</span></a>
+            <a href="/" className="game-wordmark mb-5" aria-label="Топ-Спин — главная"><img src={logo} alt="Топ-Спин" className="signature-footer-logo"/></a>
             <p className="text-muted-foreground max-w-md">
               Клуб настольного тенниса «Топ-Спин» — это место, где каждый может
               открыть для себя увлекательный мир настольного тенниса. Приходите
@@ -120,7 +121,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="game-footer-word" aria-hidden="true">TOPSPIN.</div>
+        <div className="signature-footer-line" aria-hidden="true"><span>ИГРАЙ. РАСТИ. ПОБЕЖДАЙ.</span><span>ЕКАТЕРИНБУРГ / TOPSPIN</span></div>
         {/* Copyright */}
         <div className="pt-8 border-t border-border/30 text-center text-muted-foreground text-sm">
           <p>© {currentYear} Клуб настольного тенниса «Топ-Спин». Все права защищены.</p>

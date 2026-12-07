@@ -90,7 +90,7 @@ export function Services({ headingLevel = 2 }: ServicesProps) {
                   <div className="text-right shrink-0"><span className="text-2xl font-bold text-primary tabular-nums">{service.price} ₽</span>{service.priceNote && <span className="text-xs text-muted-foreground block">{service.priceNote}</span>}</div>
                 </div>
                 <p className="text-muted-foreground mb-4 flex-grow">{service.description}</p>
-                <ul className="flex flex-wrap gap-2 mb-6">{service.features.map(feature=><li className="border border-border px-2 py-1 text-xs text-muted-foreground" key={feature}>{feature}</li>)}</ul>
+                <ul className="flex flex-wrap gap-2 mb-6">{service.features.map(feature=><li className="border border-border rounded-sm px-2 py-1 text-xs text-muted-foreground" key={feature}>{feature}</li>)}</ul>
                 <Button onClick={openBooking} variant="outline" className="min-h-12 w-full border-primary/50 text-primary hover:bg-primary hover:text-primary-foreground">Записаться <span aria-hidden="true" className="ml-auto">↗</span></Button>
               </div>
             </article>

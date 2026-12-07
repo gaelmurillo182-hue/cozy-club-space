@@ -103,15 +103,13 @@ export function Trainers({ headingLevel = 2 }: TrainersProps) {
 
       <div className="container mx-auto px-4 relative z-10">
         {/* Section header */}
-        <div className="text-center mb-16">
-          <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-            Наша команда
-          </span>
+        <div className="game-section-head">
+          <div><p className="game-section-kicker">03 / КОМАНДА</p>
           <Heading className="text-3xl md:text-5xl font-bold font-display mb-6">
             Профессиональные{" "}
             <span className="text-gradient-gold">тренеры</span>
-          </Heading>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+          </Heading></div>
+          <p className="text-muted-foreground text-lg max-w-xl">
             Наши тренеры — опытные спортсмены и педагоги, которые помогут вам
             достичь ваших целей в настольном теннисе.
           </p>
@@ -129,6 +127,8 @@ export function Trainers({ headingLevel = 2 }: TrainersProps) {
                 <img
                   src={trainer.photo}
                   alt={trainer.name}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
@@ -143,7 +143,7 @@ export function Trainers({ headingLevel = 2 }: TrainersProps) {
                 </p>
 
                 {/* Description */}
-                <p className="text-muted-foreground text-sm mb-4 line-clamp-3">
+                <p className="text-muted-foreground text-sm mb-4">
                   {trainer.description}
                 </p>
 
