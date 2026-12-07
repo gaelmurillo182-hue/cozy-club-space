@@ -1,0 +1,3 @@
+# TOPSPIN — GAME ON
+
+Editorial racket-sport brand: graphite #101010, asphalt #202020, acid lime #D4FF00, off-white #F5F5F0. Oswald display + Manrope body. Inspired by TWOTWO, Nike, Strava and Scrolltide (not a copy). Real existing club assets, no invented prices or reviews. Photography, ball trajectories, large uppercase section titles and minimal borders. Primary CTA: Начать играть / Записаться. Accessible focus, reduced motion, responsive layouts. Lightweight CSS motion instead of WebGL. Preserve booking context, Supabase, YCLIENTS, analytics, SEO routes and canonical domain. Test at 360/390/768/1024/1440, keyboard and booking modal before release.

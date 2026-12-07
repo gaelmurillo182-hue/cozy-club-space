@@ -11,21 +11,21 @@ export function Hall({ headingLevel = 2 }: HallProps) {
   return (
     <section id="hall" className="py-20 bg-muted/30">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-10">
-          <Heading className="text-3xl md:text-4xl font-bold font-display mb-4">
+        <div className="game-section-head">
+          <div><p className="game-section-kicker">02 / ПРОСТРАНСТВО</p><Heading>
             Наш <span className="text-gradient-gold">зал</span>
-          </Heading>
-          <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
+          </Heading></div>
+          <p className="text-muted-foreground text-lg">
             Современный зал с профессиональными столами JOOLA и покрытием для комфортной игры
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-[1.3fr_1fr] gap-4">
           <div className="rounded-2xl overflow-hidden border border-border/50 shadow-lg">
             <img
               src={hall1}
               alt="Зал клуба настольного тенниса Топ-Спин — столы JOOLA"
-              className="w-full h-64 md:h-80 object-cover"
+              className="w-full h-64 md:h-[420px] object-cover"
               loading="lazy"
             />
           </div>

@@ -56,7 +56,7 @@ export function About({ headingLevel = 2 }: AboutProps) {
 
       <div className="container mx-auto px-4 relative z-10">
         {/* Section header */}
-        <div className="text-center mb-16">
+        <div className="mb-12 max-w-3xl">
           <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
             О нашем клубе
           </span>
@@ -64,7 +64,7 @@ export function About({ headingLevel = 2 }: AboutProps) {
             Почему выбирают{" "}
             <span className="text-gradient-gold">«Топ-Спин»</span>
           </Heading>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+          <p className="text-muted-foreground text-lg max-w-2xl">
             Мы создали пространство, где каждый может раскрыть свой потенциал
             в настольном теннисе — от первого знакомства с ракеткой до
             профессиональных турниров.
@@ -98,7 +98,7 @@ export function About({ headingLevel = 2 }: AboutProps) {
             { value: "140+", label: "Турниров в год" },
             { value: "4", label: "Стола" },
           ].map((stat) => (
-            <div key={stat.label} className="text-center">
+            <div key={stat.label} className="border-t border-border pt-5 text-left">
               <div className="text-4xl md:text-5xl font-bold text-gradient-gold mb-2 font-display">
                 {stat.value}
               </div>
