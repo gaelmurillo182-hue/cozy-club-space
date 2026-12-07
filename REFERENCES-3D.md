@@ -1,0 +1,3 @@
+# TOPSPIN 3D Interactive
+
+References: https://github.com/softchris/octo-pong (interactive table tennis); https://github.com/Romeo-mz/Modelisation3D (table geometry); https://threejs.org/examples/ (lighting, geometry, interaction). Original scene implementation; no third-party game source or models copied. Three.js 0.180.0 (MIT). Logo uses existing club asset on a solid sign, not an extruded vector logo. Real-time gravity and table collision use lightweight custom math. Scene lazy-loads, renders on demand, uses a DPR cap, stops when out of view, supports reduced-motion and falls back to existing hall photography when WebGL is unavailable. Existing booking, contact, analytics and routes unchanged. Verify preview before production.
