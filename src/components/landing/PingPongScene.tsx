@@ -33,7 +33,7 @@ export function PingPongScene() {
     <div className="game-hero-visual ping-scene">
       <img className="game-hero-image ping-fallback" src={hall} alt="Зал клуба Топ-Спин" decoding="async" />
       <div className="game-visual-shade" aria-hidden="true"/>
-      <div ref={host} className="ping-canvas" aria-hidden="true"/>
+      <div ref={host} className="ping-canvas" style={{ visibility: ready ? "visible" : "hidden" }} aria-hidden="true"/>
       <div className="ping-top"><span><i/> TOPSPIN / INTERACTIVE COURT</span><span>01 — GAME ON</span></div>
       <div className="ping-title" aria-hidden="true">ТОП-СПИН<span>.</span></div>
       {ready && <div className="ping-hud">
