@@ -296,8 +296,6 @@ main section[id] .rounded-xl{border-radius:7px}
 .signature-online-booking:hover{background:#E6C995;transform:translateY(-2px)}
 .signature-online-booking svg{width:19px;height:19px;flex-shrink:0}
 .signature-online-booking:focus-visible{outline:2px solid #F4F1EA;outline-offset:3px}
-/* Hide only the third-party default launcher; the provider's booking dialog stays untouched. */
-body > .yclients-button,body > #yclients-button,body > .yclients-button-wrapper,body > .ms_booking:not(#signature-online-booking),body > #ms_booking:not(#signature-online-booking),.yclients-button:not(.signature-online-booking){display:none!important}
 @media(min-width:1101px) and (max-width:1240px){.signature-logo{width:210px}.game-desktop-nav{gap:11px}.game-nav{gap:12px}}
 @media(min-width:768px) and (max-width:1050px){.signature-wall-sign{width:32%;right:3%;top:30%}.signature-title{font-size:clamp(66px,8.5vw,100px)}}
 @media(max-width:767px){
