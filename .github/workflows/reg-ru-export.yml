@@ -1,0 +1,38 @@
+name: REG.RU static export
+on:
+  push:
+    branches: [export/reg-ru-signature]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Configure Apache SPA routes
+        run: |
+          cat > dist/.htaccess <<'EOF'
+          DirectoryIndex index.html
+          <IfModule mod_rewrite.c>
+            RewriteEngine On
+            RewriteCond %{REQUEST_FILENAME} !-f
+            RewriteCond %{REQUEST_FILENAME} !-d
+            RewriteRule ^ index.html [L]
+          </IfModule>
+          EOF
+          test -f dist/index.html
+          test -d dist/assets
+      - uses: actions/upload-artifact@v4
+        with:
+          name: topspin-reg-ru
+          path: dist/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
