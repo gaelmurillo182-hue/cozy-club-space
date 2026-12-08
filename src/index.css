@@ -304,11 +304,15 @@ main section[id] .rounded-xl{border-radius:7px}
  .game-nav-actions{gap:5px;flex-shrink:0}
  .game-button-small{padding-inline:9px}
  .game-menu-toggle{width:40px;height:44px}
- .signature-wall-sign{width:34%;right:3.5%;top:190px;transform:perspective(500px) rotateY(-13deg) skewY(-6deg)}
+ /* Crop towards the right wall and position the sign within the wall, not the ceiling. */
+ .signature-photo{object-position:86% center}
+ .signature-wall-sign{width:32%;max-width:210px;right:4.5%;top:31%;transform:perspective(600px) rotateY(-12deg) skewY(-9deg)}
+ .signature-wall-logo{filter:drop-shadow(0 1px 0 #B68D55) drop-shadow(1px 2px 0 #70502D) drop-shadow(2px 3px 2px #0009)}
+ .signature-wall-halo{inset:-20% -6%;filter:blur(8px)}
  .signature-content{min-height:660px;padding-bottom:70px!important}
  .signature-title{line-height:1.04}
  .signature-online-booking{right:max(10px,env(safe-area-inset-right));bottom:calc(10px + env(safe-area-inset-bottom,0px));padding:10px 13px;font-size:12px}
  body{padding-bottom:66px}
 }
-@media(max-width:370px){.signature-logo{width:132px}.game-button-small svg{display:none}.signature-wall-sign{width:30%;right:3%;top:185px}}
+@media(max-width:370px){.signature-logo{width:132px}.game-button-small svg{display:none}.signature-wall-sign{width:30%;right:4%;top:31%}}
 @media(prefers-reduced-motion:reduce){.signature-online-booking:hover{transform:none}}
