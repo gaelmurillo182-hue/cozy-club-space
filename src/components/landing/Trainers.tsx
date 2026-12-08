@@ -1,53 +1,11 @@
-import { Award, Star, Phone } from "lucide-react";
+import { Award, Phone } from "lucide-react";
 import { trackGoal } from "@/lib/metrika";
 
-import veraSmirnova from "@/assets/trainers/vera-smirnova.png";
-import polinaDegtyareva from "@/assets/trainers/polina-degtyareva.png";
-import evgenyPopov from "@/assets/trainers/evgeny-popov.png";
 import alexeyKarmanov from "@/assets/trainers/alexey-karmanov.png";
 import arinaAssapova from "@/assets/trainers/arina-assapova.png";
 import alexanderTyutryumov from "@/assets/trainers/alexander-tyutryumov.png";
 
 const trainers = [
-  {
-    name: "Вера Смирнова",
-    role: "Тренер",
-    photo: veraSmirnova,
-    achievements: [
-      "Мастер спорта",
-      "Победитель Клубного Чемпионата ФНТР (супер-лига)",
-      "Призёр Первенства России",
-      "Призёр Чемпионата УрФО",
-    ],
-    description: "Опыт и профессионализм Веры позволяет ей эффективно передавать знания и навыки ученикам.",
-    phone: "+7 992 335-26-47",
-    telegram: "@verochkkaa",
-  },
-  {
-    name: "Полина Дегтярева",
-    role: "Тренер",
-    photo: polinaDegtyareva,
-    achievements: [
-      "Мастер спорта",
-      "Призёр Командного чемпионата России",
-      "Многократный победитель первенств УрФО",
-    ],
-    description: "Владеет глубокими знаниями техники и тактики игры, а также принципами эффективного тренировочного процесса.",
-    phone: "+7 912 617-80-61",
-    telegram: "@Polinaaa21deg",
-  },
-  {
-    name: "Евгений Попов",
-    role: "Тренер",
-    photo: evgenyPopov,
-    achievements: [
-      "КМС",
-      "Призёр областных и российских соревнований",
-      "Опыт выступлений на уровне страны",
-    ],
-    description: "Находит общий язык с каждым спортсменом — от младших возрастов до взрослых игроков.",
-    phone: "+7 912 634-74-35",
-  },
   {
     name: "Алексей Карманов",
     role: "Тренер",
