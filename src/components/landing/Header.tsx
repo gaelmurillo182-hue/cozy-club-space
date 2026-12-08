@@ -3,7 +3,7 @@ import { Menu, X, ArrowUpRight, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useBooking } from "@/contexts/BookingContext";
 import { trackGoal } from "@/lib/metrika";
-import logo from "@/assets/logo.png";
+import { BrandLogo } from "@/components/landing/BrandLogo";
 const navLinks = [
   { href: "/about", label: "Клуб" },
   { href: "/services", label: "Услуги" },
@@ -19,7 +19,7 @@ export function Header() {
   return (
     <header className="game-header">
       <div className="container game-nav" onKeyDown={e=>{if(e.key==="Escape")setIsMobileMenuOpen(false);}}>
-        <Link to="/" onClick={closeMenu} className="game-wordmark" aria-label="Топ-Спин — главная"><img src={logo} className="signature-logo" alt="Топ-Спин"/></Link>
+        <Link to="/" onClick={closeMenu} className="game-wordmark" aria-label="Топ-Спин — главная"><BrandLogo className="signature-logo" decorative/></Link>
         <nav className="game-desktop-nav" aria-label="Основное меню">
           {navLinks.map(link=><Link key={link.href} to={link.href} onClick={closeMenu}>{link.label}</Link>)}
         </nav>

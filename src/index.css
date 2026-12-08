@@ -280,3 +280,37 @@ main section[id] .rounded-xl{border-radius:7px}
 }
 @media(max-width:370px){.signature-title{font-size:51px}.signature-logo{width:96px}.signature-copy .game-hero-actions{gap:8px}.signature-secondary{padding-inline:9px}.signature-copy .game-button{padding-inline:12px}}
 @media(prefers-reduced-motion:reduce){.signature-format img{transition:none}}
+
+/* Signature identity: horizontal original artwork, no transparent margins. */
+.signature-logo{width:clamp(210px,19vw,286px);height:auto;max-height:70px;overflow:visible;filter:drop-shadow(0 1px 2px #0008)}
+.signature-footer-logo{width:min(300px,100%);height:auto;overflow:visible}
+.game-nav{gap:16px}
+.game-desktop-nav{gap:clamp(10px,1.3vw,23px)}
+.signature-wall-sign{position:absolute;z-index:0;pointer-events:none;right:5.2%;top:32%;width:30%;max-width:570px;transform:perspective(1100px) rotateY(-15deg) skewY(-6deg);transform-origin:center}
+.signature-wall-logo{position:relative;display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 1px 0 #f4d28e) drop-shadow(2px 3px 0 #856237) drop-shadow(3px 4px 0 #4c331b) drop-shadow(5px 8px 5px #0009) drop-shadow(0 0 9px #edc17a35)}
+.signature-wall-halo{position:absolute;inset:-38% -9%;background:radial-gradient(ellipse at center,#ffe1a32b 0%,#ffe1a310 36%,transparent 73%);filter:blur(14px)}
+.signature-content{z-index:1}
+.signature-copy{z-index:1}
+.signature-title{line-height:1.04}
+.signature-online-booking{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:45;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 15px;border-radius:999px;border:1px solid #E1C28E;background:#C8A46B;color:#111315;font:800 13px/1.2 Manrope,Arial,sans-serif;box-shadow:0 6px 24px #0006;text-decoration:none;transition:background .2s,transform .2s}
+.signature-online-booking:hover{background:#E6C995;transform:translateY(-2px)}
+.signature-online-booking svg{width:19px;height:19px;flex-shrink:0}
+.signature-online-booking:focus-visible{outline:2px solid #F4F1EA;outline-offset:3px}
+/* Hide only the third-party default launcher; the provider's booking dialog stays untouched. */
+body > .yclients-button,body > #yclients-button,body > .yclients-button-wrapper,body > .ms_booking:not(#signature-online-booking),body > #ms_booking:not(#signature-online-booking),.yclients-button:not(.signature-online-booking){display:none!important}
+@media(min-width:1101px) and (max-width:1240px){.signature-logo{width:210px}.game-desktop-nav{gap:11px}.game-nav{gap:12px}}
+@media(min-width:768px) and (max-width:1050px){.signature-wall-sign{width:32%;right:3%;top:30%}.signature-title{font-size:clamp(66px,8.5vw,100px)}}
+@media(max-width:767px){
+ .signature-logo{width:clamp(132px,43vw,200px);height:auto;max-height:53px}
+ .game-nav{gap:7px;min-height:62px;padding:8px 10px!important}
+ .game-nav-actions{gap:5px;flex-shrink:0}
+ .game-button-small{padding-inline:9px}
+ .game-menu-toggle{width:40px;height:44px}
+ .signature-wall-sign{width:34%;right:3.5%;top:190px;transform:perspective(500px) rotateY(-13deg) skewY(-6deg)}
+ .signature-content{min-height:660px;padding-bottom:70px!important}
+ .signature-title{line-height:1.04}
+ .signature-online-booking{right:max(10px,env(safe-area-inset-right));bottom:calc(10px + env(safe-area-inset-bottom,0px));padding:10px 13px;font-size:12px}
+ body{padding-bottom:66px}
+}
+@media(max-width:370px){.signature-logo{width:132px}.game-button-small svg{display:none}.signature-wall-sign{width:30%;right:3%;top:185px}}
+@media(prefers-reduced-motion:reduce){.signature-online-booking:hover{transform:none}}

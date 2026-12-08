@@ -1,6 +1,6 @@
 import { MapPin, Phone, Mail } from "lucide-react";
 import { trackGoal } from "@/lib/metrika";
-import logo from "@/assets/logo.png";
+import { BrandLogo } from "@/components/landing/BrandLogo";
 
 
 export function Footer() {
@@ -12,7 +12,7 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-8 mb-12">
           {/* Logo & About */}
           <div className="md:col-span-2">
-            <a href="/" className="game-wordmark mb-5" aria-label="Топ-Спин — главная"><img src={logo} alt="Топ-Спин" className="signature-footer-logo"/></a>
+            <a href="/" className="game-wordmark mb-5" aria-label="Топ-Спин — главная"><BrandLogo className="signature-footer-logo" decorative/></a>
             <p className="text-muted-foreground max-w-md">
               Клуб настольного тенниса «Топ-Спин» — это место, где каждый может
               открыть для себя увлекательный мир настольного тенниса. Приходите

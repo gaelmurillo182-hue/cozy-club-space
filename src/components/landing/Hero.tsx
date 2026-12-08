@@ -2,6 +2,7 @@ import { ArrowDown, ArrowUpRight, MapPin, Phone } from "lucide-react";
 import { useBooking } from "@/contexts/BookingContext";
 import { trackGoal } from "@/lib/metrika";
 import hall from "@/assets/hall-1.jpg";
+import { BrandLogo } from "@/components/landing/BrandLogo";
 import kids from "@/assets/training-kids.jpg";
 import adults from "@/assets/adult-training.jpg";
 import equipment from "@/assets/equipment.jpg";
@@ -19,6 +20,7 @@ export function Hero() {
       <div className="signature-stage">
         <img src={hall} alt="Зал клуба Топ-Спин с профессиональными столами для настольного тенниса" fetchPriority="high" decoding="async" className="signature-photo"/>
         <div className="signature-overlay" aria-hidden="true"/>
+        <div className="signature-wall-sign" aria-hidden="true"><div className="signature-wall-halo"/><BrandLogo className="signature-wall-logo" decorative/></div>
         <div className="container signature-content">
           <div className="signature-copy">
             <div className="game-eyebrow"><span className="game-dot"/> КЛУБ НАСТОЛЬНОГО ТЕННИСА · ЕКАТЕРИНБУРГ</div>
