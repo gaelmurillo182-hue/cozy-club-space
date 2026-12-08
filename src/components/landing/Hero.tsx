@@ -24,7 +24,10 @@ export function Hero() {
         <div className="container signature-content">
           <div className="signature-copy">
             <div className="game-eyebrow"><span className="game-dot"/> КЛУБ НАСТОЛЬНОГО ТЕННИСА · ЕКАТЕРИНБУРГ</div>
-            <h1 id="hero-title" className="signature-title">Играй.<br/><span>Расти.</span><br/>Побеждай.</h1>
+            <div className="signature-heading-layout">
+              <h1 id="hero-title" className="signature-title"><span className="signature-title-short"><span className="signature-title-first">Играй.</span><span className="signature-title-gold">Расти.</span></span><span className="signature-title-last">Побеждай.</span></h1>
+              <div className="signature-mobile-wall-sign" aria-hidden="true"><BrandLogo className="signature-mobile-wall-logo" decorative/></div>
+            </div>
             <p className="signature-description">От первого удара до турнирной победы. Тренировки, турниры и свободная игра для детей и взрослых в клубе «Топ-Спин».</p>
             <div className="game-hero-actions">
               <button type="button" className="game-button" onClick={openBooking}>Записаться <ArrowUpRight size={20} aria-hidden="true"/></button>
